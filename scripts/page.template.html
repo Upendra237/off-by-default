@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's your score? · off-by-default</title>
+<meta name="description" content="Count how many ads, tracking and AI training switches were on in your apps, and turn them off.">
+<meta name="color-scheme" content="light dark">
+<style>
+:root {
+  --paper: #eef1f4; --card: #fff; --ink: #14202b; --soft: #51606e; --line: #cfd7de;
+  --on: #b83a08; --off: #6b7885; --pick: #14202b; --pick-ink: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0d1117; --card: #161d26; --ink: #e8edf2; --soft: #9aa8b5; --line: #334050;
+    --on: #ff8551; --off: #8b98a5; --pick: #e8edf2; --pick-ink: #0d1117;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding: 16px 0 96px; }
+body {
+  margin: 0; padding: 0 16px 120px; background: var(--paper); color: var(--ink);
+  font: 17px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main { max-width: 700px; margin: 0 auto; }
+header { padding: 40px 0 8px; }
+h1 { font-size: clamp(30px, 7vw, 44px); line-height: 1.12; letter-spacing: -.02em; margin: 0 0 12px; text-wrap: balance; }
+h2 { font-size: 23px; line-height: 1.25; margin: 40px 0 6px; }
+h3 { font-size: 18px; line-height: 1.35; margin: 0; }
+p { margin: 0 0 12px; }
+a { color: inherit; text-underline-offset: 3px; }
+.soft { color: var(--soft); }
+.small { font-size: 15px; }
+.apps { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; border: 0; }
+.apps legend { padding: 0; margin-bottom: 10px; }
+.pick { position: relative; }
+.pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pick span {
+  display: block; min-height: 44px; padding: 9px 15px; border: 1px solid var(--line);
+  border-radius: 22px; background: var(--card);
+}
+.pick input:checked + span { background: var(--pick); border-color: var(--pick); color: var(--pick-ink); }
+.pick input:focus-visible + span, button:focus-visible, a:focus-visible { outline: 3px solid var(--on); outline-offset: 2px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-top: 12px; }
+.card p { margin: 6px 0 0; }
+.where { padding-left: 12px; border-left: 3px solid var(--line); overflow-wrap: anywhere; }
+.answer { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0 0; padding: 0; border: 0; min-width: 0; }
+.answer legend { padding: 0; margin-bottom: 8px; font-weight: 600; }
+.answer .pick span { height: 100%; padding: 10px 6px; border-radius: 10px; text-align: center; line-height: 1.3; }
+.answer .on input:checked + span { background: var(--on); border-color: var(--on); color: var(--card); }
+button, .button {
+  font: inherit; font-weight: 600; min-height: 44px; padding: 9px 18px; border-radius: 10px;
+  border: 1px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer;
+}
+.main-button { background: var(--pick); color: var(--pick-ink); }
+.row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+canvas { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); margin-top: 14px; }
+.bar { position: fixed; inset: auto 0 0; background: var(--card); border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); }
+.bar div { max-width: 700px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.bar strong { font-variant-numeric: tabular-nums; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>How many of these were on in your apps?</h1>
+    <p>Apps have switches for ads, tracking and AI training. Check yours, turn off what you don't want, and see your score.</p>
+    <p class="soft small">Your answers stay on this device. This page sends nothing anywhere.</p>
+  </header>
+
+  <section aria-labelledby="pick-title">
+    <h2 id="pick-title">1. Pick your apps</h2>
+    <fieldset class="apps" id="apps"><legend class="soft">Tap the ones you use.</legend></fieldset>
+  </section>
+
+  <section id="check" aria-labelledby="check-title" hidden>
+    <h2 id="check-title">2. Check each switch</h2>
+    <p class="soft">Open it, look at it, then say how you found it.</p>
+    <div id="list"></div>
+  </section>
+
+  <section id="result" aria-labelledby="result-title" hidden>
+    <h2 id="result-title">3. Your score</h2>
+    <p id="result-text"></p>
+    <canvas id="picture" width="1200" height="630" role="img"></canvas>
+    <div class="row">
+      <button type="button" class="main-button" id="share" hidden>Share</button>
+      <button type="button" class="main-button" id="save">Save picture</button>
+      <button type="button" id="copy">Copy text</button>
+      <button type="button" id="clear">Clear my answers</button>
+    </div>
+    <p class="soft small" id="message" role="status" style="min-height:1.5em;margin-top:10px"></p>
+  </section>
+
+  <footer class="soft small">
+    <p>{{TOTAL}} switches in {{SERVICES}} apps and services, checked on <span id="updated"></span>. Your app may look different.</p>
+    <p>Sources and the full list: <a href="https://github.com/Upendra237/off-by-default">github.com/Upendra237/off-by-default</a>. Made by Upendra237. Not connected to any company listed here.</p>
+  </footer>
+</main>
+
+<div class="bar" id="bar" hidden><div><span><strong id="count"></strong> <span class="soft" id="left"></span></span><button type="button" id="jump">See score</button></div></div>
+
+<script>
+const data = /*DATA*/null;
+const REPO = 'github.com/Upendra237/off-by-default';
+const KEY = 'off-by-default';
+const $ = (id) => document.getElementById(id);
+
+let state = { apps: [], answers: {} };
+try {
+  const saved = JSON.parse(localStorage.getItem(KEY));
+  if (Array.isArray(saved?.apps) && saved.answers) state = saved;
+} catch { /* Storage is off, so answers last until the page closes. */ }
+const remember = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* Same as above. */ } };
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+
+function choice(type, name, value, text, checked, className = '') {
+  const input = el('input', { type, name, value, checked });
+  return { input, node: el('label', { className: `pick ${className}` }, input, el('span', { textContent: text })) };
+}
+
+const chosen = () => data.services.filter((service) => state.apps.includes(service.id));
+function score() {
+  const items = chosen().flatMap((service) => service.settings);
+  const answers = items.map((item) => state.answers[item.id]);
+  const on = answers.filter((a) => a === 'on').length;
+  const off = answers.filter((a) => a === 'off').length;
+  return { on, seen: on + off, left: answers.filter((a) => !a).length };
+}
+
+function drawApps() {
+  for (const service of [...data.services].sort((a, b) => a.name.localeCompare(b.name))) {
+    const { input, node } = choice('checkbox', 'app', service.id, service.name, state.apps.includes(service.id));
+    input.addEventListener('change', () => {
+      state.apps = input.checked ? [...state.apps, service.id] : state.apps.filter((id) => id !== service.id);
+      remember();
+      drawList();
+      drawScore();
+    });
+    $('apps').append(node);
+  }
+}
+
+function drawCard(item) {
+  const card = el('article', { className: 'card' }, el('h3', { textContent: item.name }), el('p', { textContent: item.what }));
+  if (item.who) card.append(el('p', { className: 'soft small', textContent: `For: ${item.who}.` }));
+  if (item.note) card.append(el('p', { className: 'soft small', textContent: item.note }));
+  const where = el('p', { className: 'where small', textContent: item.path });
+  if (!item.path.includes(item.label)) where.append(el('br'), 'Switch: ', el('em', { textContent: item.label }));
+  card.append(where);
+  if (item.link) {
+    card.append(el('p', {}, el('a', { href: item.link, target: '_blank', rel: 'noopener noreferrer', textContent: 'Open this setting' })));
+  }
+  const group = el('fieldset', { className: 'answer' }, el('legend', { textContent: 'How was it?' }));
+  for (const [value, text] of [['on', 'It was on'], ['off', 'It was off'], ['skip', "Can't find"]]) {
+    const { input, node } = choice('radio', item.id, value, text, state.answers[item.id] === value, value);
+    input.addEventListener('change', () => { state.answers[item.id] = value; remember(); drawScore(); });
+    group.append(node);
+  }
+  card.append(group);
+  return card;
+}
+
+function drawList() {
+  $('list').replaceChildren(...chosen().map((service) =>
+    el('section', {}, el('h3', { textContent: service.name, style: 'margin-top:28px;font-size:21px' }), ...service.settings.map(drawCard))));
+}
+
+const sentence = ({ on, seen }) => `${on} of ${seen} ${seen === 1 ? 'switch' : 'switches'} for ads, tracking and AI training ${on === 1 && seen === 1 ? 'was' : 'were'} on in my apps.`;
+
+function drawPicture({ on, seen }) {
+  const canvas = $('picture');
+  const c = canvas.getContext('2d');
+  const font = (weight, size) => { c.font = `${weight} ${size}px -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif`; };
+  c.fillStyle = '#14202b';
+  c.fillRect(0, 0, 1200, 630);
+  c.fillStyle = '#fff';
+  font(700, 132);
+  c.fillText(`${on} of ${seen}`, 60, 172);
+  font(500, 40);
+  c.fillText(`${seen === 1 ? 'switch' : 'switches'} for ads, tracking and AI training`, 64, 238);
+  c.fillText('were on in my apps.', 64, 288);
+  // One switch for each answer: the ones that were on come first.
+  let size = 96;
+  let perRow;
+  for (; size > 20; size -= 2) {
+    perRow = Math.floor((1080 + size * 0.28) / (size * 1.28));
+    if (Math.ceil(seen / perRow) * size * 0.78 <= 210) break;
+  }
+  const high = size * 0.56;
+  for (let i = 0; i < seen; i += 1) {
+    const x = 60 + (i % perRow) * size * 1.28;
+    const y = 330 + Math.floor(i / perRow) * size * 0.78;
+    c.fillStyle = i < on ? '#ff7a42' : '#51606e';
+    c.beginPath();
+    c.arc(x + high / 2, y + high / 2, high / 2, Math.PI / 2, Math.PI * 1.5);
+    c.arc(x + size - high / 2, y + high / 2, high / 2, Math.PI * 1.5, Math.PI / 2);
+    c.fill();
+    c.fillStyle = '#fff';
+    c.beginPath();
+    c.arc(i < on ? x + size - high / 2 : x + high / 2, y + high / 2, high * 0.38, 0, Math.PI * 2);
+    c.fill();
+  }
+  c.fillStyle = '#c3cdd6';
+  font(500, 32);
+  c.fillText(`Count yours: ${REPO}`, 64, 590);
+  canvas.setAttribute('aria-label', `Your result picture. ${sentence({ on, seen })}`);
+}
+
+function drawScore() {
+  const now = score();
+  const anyApp = state.apps.length > 0;
+  $('check').hidden = $('bar').hidden = !anyApp;
+  $('result').hidden = !anyApp || !now.seen;
+  $('jump').hidden = !now.seen;
+  $('count').textContent = now.seen ? `${now.on} of ${now.seen} were on` : 'No answers yet';
+  $('left').textContent = now.left ? `${now.left} left` : 'All done';
+  if (!now.seen) return;
+  $('result-text').textContent = `${now.on} of the ${now.seen} you checked ${now.on === 1 ? 'was' : 'were'} on.${now.left ? ` You have ${now.left} left to check.` : ''}`;
+  drawPicture(now);
+}
+
+const shareText = () => `${sentence(score())} Count yours: https://${REPO}`;
+const say = (text) => { $('message').textContent = text; };
+const picture = () => new Promise((done) => { $('picture').toBlob(done, 'image/png'); });
+
+$('save').addEventListener('click', async () => {
+  const url = URL.createObjectURL(await picture());
+  el('a', { href: url, download: 'my-off-by-default-score.png' }).click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  say('Picture saved.');
+});
+$('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(shareText());
+    say('Text copied.');
+  } catch {
+    say(shareText());
+  }
+});
+if (navigator.share) {
+  $('share').hidden = false;
+  $('save').classList.remove('main-button');
+  $('share').addEventListener('click', async () => {
+    const file = new File([await picture()], 'my-off-by-default-score.png', { type: 'image/png' });
+    const post = { text: shareText() };
+    if (navigator.canShare?.({ files: [file] })) post.files = [file];
+    try { await navigator.share(post); } catch { /* The person closed the share sheet. */ }
+  });
+}
+$('clear').addEventListener('click', () => {
+  state = { apps: [], answers: {} };
+  remember();
+  for (const box of document.querySelectorAll('#apps input')) box.checked = false;
+  drawList();
+  drawScore();
+  scrollTo({ top: 0 });
+});
+$('jump').addEventListener('click', () => $('result').scrollIntoView());
+
+$('updated').textContent = data.updated;
+drawApps();
+drawList();
+drawScore();
+</script>
+</body>
+</html>

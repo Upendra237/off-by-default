@@ -1,0 +1,2075 @@
+{
+  "updated": "2026-12-25",
+  "kinds": {
+    "ai": "AI training",
+    "ads": "Ads",
+    "tracking": "Tracking",
+    "public": "Seen by others"
+  },
+  "services": [
+    {
+      "id": "google",
+      "name": "Google, Gmail and YouTube",
+      "settings": [
+        {
+          "id": "google-gemini-training",
+          "kind": "ai",
+          "name": "Gemini learning from your chats",
+          "what": "Google uses your Gemini chats, and the files you attach, to train its AI. People also review some chats.",
+          "label": "Chat content including text & attachments",
+          "starts": "on",
+          "note": "Starts on for people 18 or over.",
+          "path": "Gemini > Settings > Gemini History > untick the chat content box",
+          "link": "https://myactivity.google.com/product/gemini",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Gemini Apps Help",
+              "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Gemini Apps Help",
+            "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop"
+          },
+          "startHere": true
+        },
+        {
+          "id": "google-gemini-history",
+          "kind": "tracking",
+          "name": "Gemini saving your chats",
+          "what": "Gemini keeps your chats in your Google Account for 18 months.",
+          "label": "History",
+          "starts": "on",
+          "note": "Starts on for people 18 or over.",
+          "path": "Gemini > Settings > Gemini History > Turn off",
+          "link": "https://myactivity.google.com/product/gemini",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Gemini Apps Help",
+              "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Gemini Apps Help",
+            "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop"
+          }
+        },
+        {
+          "id": "google-search-training",
+          "kind": "ai",
+          "name": "Google learning from your searches",
+          "what": "Google uses what you do in Search, Maps and Shopping to train its AI.",
+          "label": "Allow model training with your Search Services History",
+          "starts": "unstated",
+          "note": "New switch, announced on 30 November 2026 and still reaching accounts. If you don't see it yet, turning off the history below also stops the training.",
+          "path": "Search Services History > untick the model training box",
+          "link": "https://myactivity.google.com/search-services/settings",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Google Search Help",
+              "url": "https://support.google.com/websearch/answer/17024959?hl=en"
+            },
+            {
+              "name": "Google blog",
+              "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+            },
+            {
+              "name": "Malwarebytes, Dec 2026",
+              "url": "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "google-search-history",
+          "kind": "tracking",
+          "name": "Google saving your searches",
+          "what": "Google keeps your activity in Search, Maps, Shopping, Flights, Hotels, Translate and News.",
+          "label": "Search Services History",
+          "starts": "reported",
+          "note": "If your older Web & App Activity was off, this starts off too.",
+          "path": "Search Services History > Turn off",
+          "link": "https://myactivity.google.com/search-services/settings",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Google Search Help",
+              "url": "https://support.google.com/websearch/answer/17024959?hl=en"
+            },
+            {
+              "name": "Google Search Help",
+              "url": "https://support.google.com/websearch/answer/17025248?hl=en"
+            },
+            {
+              "name": "Tom's Guide, June 2026",
+              "url": "https://tomsguide.com/ai/google-just-changed-a-major-privacy-setting-heres-the-switch-i-turned-off-immediately"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Tom's Guide, June 2026",
+            "url": "https://tomsguide.com/ai/google-just-changed-a-major-privacy-setting-heres-the-switch-i-turned-off-immediately"
+          }
+        },
+        {
+          "id": "google-search-personal",
+          "kind": "tracking",
+          "name": "Google shaping results around you",
+          "what": "Google uses what it has saved about you to change the results you see.",
+          "label": "Search Services Personalization",
+          "starts": "reported",
+          "path": "Data & privacy > Personalization settings",
+          "link": "https://google.com/search-personalization",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Google Search Help",
+              "url": "https://support.google.com/websearch/answer/17025248?hl=en"
+            },
+            {
+              "name": "Proton, Aug 2026",
+              "url": "https://proton.me/blog/google-privacy-settings"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Proton, Aug 2026",
+            "url": "https://proton.me/blog/google-privacy-settings"
+          }
+        },
+        {
+          "id": "google-waa",
+          "kind": "tracking",
+          "name": "Google saving what you do in its apps",
+          "what": "Google keeps activity from its apps and services, with details like device type and rough location.",
+          "label": "Web & App Activity",
+          "starts": "unstated",
+          "path": "Web & App Activity > Turn off",
+          "link": "https://myaccount.google.com/activitycontrols",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Google Account Help",
+              "url": "https://support.google.com/accounts/answer/54068?hl=en"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "google-youtube-history",
+          "kind": "tracking",
+          "name": "YouTube saving what you watch",
+          "what": "YouTube keeps the videos you watch and uses them to choose what to recommend.",
+          "label": "YouTube History",
+          "starts": "unstated",
+          "path": "My Activity > YouTube > Controls > Turn off",
+          "link": "https://myactivity.google.com/product/youtube",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "YouTube Help",
+              "url": "https://support.google.com/youtube/answer/95725"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "google-ads",
+          "kind": "ads",
+          "name": "Google ads based on you",
+          "what": "Google picks ads for you using your activity and what it guesses about you. You still see ads, but not personal ones.",
+          "label": "Personalized ads",
+          "starts": "reported",
+          "path": "My Ad Center > Personalized ads > Off",
+          "link": "https://myadcenter.google.com/home",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Google My Ad Center Help",
+              "url": "https://support.google.com/My-Ad-Center-Help/answer/12155656"
+            },
+            {
+              "name": "UK competition authority study, 2020",
+              "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "UK competition authority study, 2020",
+            "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+          },
+          "startHere": true
+        },
+        {
+          "id": "google-gmail-smart",
+          "kind": "tracking",
+          "name": "Gmail using your mail for smart features",
+          "what": "Gmail, Chat and Meet use your messages for things like suggested replies and sorting. Turning it off also turns those off.",
+          "label": "Turn on smart features in Gmail, Chat, and Meet",
+          "starts": "unstated",
+          "note": "Google says it starts off in the EEA, Japan, Switzerland and the UK. For other places, reports disagree: Google calls it opt-in, and some users found it already on. Google says it does not train Gemini on your private mail.",
+          "path": "Gmail > gear icon > See all settings > General > Smart features",
+          "link": "https://mail.google.com/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Gmail Help",
+              "url": "https://support.google.com/mail/answer/15604322"
+            },
+            {
+              "name": "Malwarebytes, Nov 2025",
+              "url": "https://www.malwarebytes.com/blog/news/2025/11/gmail-is-reading-your-emails-and-attachments-to-train-its-ai-unless-you-turn-it-off"
+            },
+            {
+              "name": "Fast Company, Dec 2026",
+              "url": "https://www.fastcompany.com/91647258/turn-off-ai-training-google-microsoft-adobe-x-meta"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startHere": true
+        },
+        {
+          "id": "google-workspace-smart",
+          "kind": "tracking",
+          "name": "Google sharing your mail and files between its apps",
+          "what": "Google uses what is in Gmail, Drive and Calendar to personalize its other apps, like Maps and Wallet.",
+          "label": "Google Workspace smart features",
+          "starts": "unstated",
+          "note": "Google says it starts off if you live in the EEA, Japan, Switzerland or the UK.",
+          "path": "Gmail > gear icon > See all settings > General > Manage Workspace smart feature settings",
+          "link": "https://mail.google.com/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Gmail Help",
+              "url": "https://support.google.com/mail/answer/15604322"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Facebook and Instagram",
+      "settings": [
+        {
+          "id": "meta-other-businesses",
+          "kind": "ads",
+          "name": "Meta using what you do on other sites and apps",
+          "what": "Other companies tell Meta what you did with them. Meta uses that to choose your ads, your feed and AI answers.",
+          "label": "Activity from other businesses",
+          "starts": "unstated",
+          "note": "Turning it off changes what Meta does with the data. It does not stop other companies from sending it. Some accounts still show the old name, Activity information from ad partners.",
+          "path": "Accounts Center > Activity from other businesses",
+          "link": "https://accountscenter.facebook.com/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Meta newsroom, June 2026",
+              "url": "https://about.fb.com/news/2026/06/better-personalization-and-changes-to-controls-for-your-activity-from-other-businesses/"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2240136/how-to-limit-instragram-from-using-data-for-ai-ads/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startHere": true
+        },
+        {
+          "id": "meta-ads-outside",
+          "kind": "ads",
+          "name": "Meta ads following you to other apps",
+          "what": "Meta uses your activity to show you ads outside Facebook and Instagram.",
+          "label": "Ads shown outside of Meta",
+          "starts": "reported",
+          "note": "In some regions it is called Ads from ad partners.",
+          "path": "Accounts Center > Ad preferences > Manage info > Ads shown outside of Meta",
+          "link": "https://accountscenter.facebook.com/",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "EFF, Jan 2025",
+              "url": "https://www.eff.org/deeplinks/2025/01/mad-meta-dont-let-them-collect-and-monetize-your-personal-data"
+            },
+            {
+              "name": "UK competition authority study, 2020",
+              "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "UK competition authority study, 2020",
+            "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "settings": [
+        {
+          "id": "chatgpt-training",
+          "kind": "ai",
+          "name": "ChatGPT learning from your chats",
+          "what": "OpenAI may use what you type and upload to train its models.",
+          "label": "Improve the model for everyone",
+          "starts": "reported",
+          "note": "Business, Enterprise and Edu accounts are not used by default.",
+          "who": "Free, Plus and Pro",
+          "path": "Settings > Data controls > Improve the model for everyone",
+          "link": "https://chatgpt.com/privacy-center",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "OpenAI Help Center",
+              "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+            },
+            {
+              "name": "TechRadar",
+              "url": "https://techradar.com/computing/artificial-intelligence/your-chatgpt-data-automatically-trains-its-ai-models-unless-you-turn-off-this-setting"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "TechRadar",
+            "url": "https://techradar.com/computing/artificial-intelligence/your-chatgpt-data-automatically-trains-its-ai-models-unless-you-turn-off-this-setting"
+          },
+          "startHere": true
+        },
+        {
+          "id": "chatgpt-ads",
+          "kind": "ads",
+          "name": "ChatGPT ads based on you",
+          "what": "ChatGPT can use your activity to choose the ads it shows you.",
+          "label": "Personalize ads",
+          "starts": "unstated",
+          "who": "Free and Go, in countries where ChatGPT shows ads",
+          "path": "Settings > Ad controls",
+          "link": "https://chatgpt.com/#settings/Advertising",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "OpenAI Help Center",
+              "url": "https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "settings": [
+        {
+          "id": "claude-training",
+          "kind": "ai",
+          "name": "Claude learning from your chats",
+          "what": "Anthropic uses your chats and coding sessions to train its models, and keeps them for up to five years instead of 30 days.",
+          "label": "Help improve our AI models",
+          "starts": "reported",
+          "note": "Anthropic says new users choose when they sign up, and older users were asked in a pop-up. Tom's Guide reported that the switch was already on in it.",
+          "who": "Free, Pro and Max",
+          "path": "Settings > Privacy > Help improve our AI models",
+          "link": "https://claude.ai/settings/data-privacy-controls",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Claude Privacy Center",
+              "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"
+            },
+            {
+              "name": "Anthropic, 2025",
+              "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+            },
+            {
+              "name": "Tom's Guide, 2025",
+              "url": "https://www.tomsguide.com/ai/claude/your-claude-chats-are-being-used-to-train-ai-heres-how-to-opt-out"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Tom's Guide, 2025",
+            "url": "https://www.tomsguide.com/ai/claude/your-claude-chats-are-being-used-to-train-ai-heres-how-to-opt-out"
+          }
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft, Windows and Copilot",
+      "settings": [
+        {
+          "id": "microsoft-ads",
+          "kind": "ads",
+          "name": "Microsoft ads based on you",
+          "what": "Microsoft uses your activity to choose ads across its sites and apps.",
+          "label": "See ads that interest you",
+          "starts": "reported",
+          "path": "Microsoft account > Privacy > Personalized ad settings",
+          "link": "https://account.microsoft.com/privacy/ad-settings/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/en-us/accessibility/microsoft-account/use-a-screen-reader-to-manage-ad-settings-in-your-microsoft-account"
+            },
+            {
+              "name": "ElevenForum guide",
+              "url": "https://www.elevenforum.com/t/enable-or-disable-personalized-ads-and-offers-for-microsoft-account.38552/latest"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "ElevenForum guide",
+            "url": "https://www.elevenforum.com/t/enable-or-disable-personalized-ads-and-offers-for-microsoft-account.38552/latest"
+          },
+          "startHere": true
+        },
+        {
+          "id": "microsoft-ads-third",
+          "kind": "ads",
+          "name": "Microsoft sharing your data for ads",
+          "what": "Microsoft shares your data with other companies so they can show you personal ads.",
+          "label": "Share my data with third parties for personalized ads",
+          "starts": "reported",
+          "path": "Microsoft account > Privacy > Personalized ad settings",
+          "link": "https://account.microsoft.com/privacy/third-party-ads",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/en-us/accessibility/microsoft-account/use-a-screen-reader-to-manage-ad-settings-in-your-microsoft-account"
+            },
+            {
+              "name": "ElevenForum guide",
+              "url": "https://www.elevenforum.com/t/enable-or-disable-personalized-ads-and-offers-for-microsoft-account.38552/latest"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "ElevenForum guide",
+            "url": "https://www.elevenforum.com/t/enable-or-disable-personalized-ads-and-offers-for-microsoft-account.38552/latest"
+          }
+        },
+        {
+          "id": "microsoft-copilot-training",
+          "kind": "ai",
+          "name": "Copilot learning from your chats",
+          "what": "Microsoft may use your typed and spoken Copilot chats to train its AI.",
+          "label": "Training on conversation activity, and Training on voice conversations",
+          "starts": "reported",
+          "note": "These steps are for the older Copilot app. Microsoft's page for the app released in August 2026 does not mention this switch.",
+          "who": "Personal accounts, 18 or over, outside Brazil, China, Israel, Nigeria, South Korea and Vietnam",
+          "path": "Copilot > your profile > Privacy",
+          "link": "https://copilot.com",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls"
+            },
+            {
+              "name": "Microsoft Copilot FAQ",
+              "url": "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot"
+            },
+            {
+              "name": "Tom's Guide, July 2026",
+              "url": "https://www.tomsguide.com/ai/i-checked-the-privacy-settings-of-every-major-ai-chatbot-heres-how-they-actually-compare"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Tom's Guide, July 2026",
+            "url": "https://www.tomsguide.com/ai/i-checked-the-privacy-settings-of-every-major-ai-chatbot-heres-how-they-actually-compare"
+          }
+        },
+        {
+          "id": "microsoft-copilot-ads",
+          "kind": "ads",
+          "name": "Copilot ads based on you",
+          "what": "Copilot can use your chats to choose the ads it shows you.",
+          "label": "Allow ads personalization",
+          "starts": "unstated",
+          "who": "Personal accounts, 18 or over",
+          "path": "Copilot > Settings > Personalization",
+          "link": "https://copilot.com",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "microsoft-office",
+          "kind": "tracking",
+          "name": "Word and Excel analyzing your files",
+          "what": "Office sends your content to Microsoft for design ideas and editing suggestions. Turning it off also turns those off.",
+          "label": "Turn on experiences that analyze your content",
+          "starts": "unstated",
+          "note": "Microsoft says it does not use customer data from these apps to train AI.",
+          "path": "Word > File > Account > Manage Settings",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/en-us/privacy/connected-experiences-in-microsoft-365"
+            },
+            {
+              "name": "Fast Company, Dec 2026",
+              "url": "https://www.fastcompany.com/91647258/turn-off-ai-training-google-microsoft-adobe-x-meta"
+            },
+            {
+              "name": "Tom's Hardware, Nov 2024",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-word-and-excel-ai-data-scraping-slyly-switched-to-opt-in-by-default-the-opt-out-toggle-is-not-that-easy-to-find"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "microsoft-windows-ad-id",
+          "kind": "ads",
+          "name": "Windows giving apps an ad number for you",
+          "what": "Windows gives you an ID number that apps can use to show you personal ads.",
+          "label": "Let apps show me personalized ads by using my advertising ID",
+          "starts": "varies",
+          "note": "Windows asks you during setup. Older versions list it under General.",
+          "path": "Windows Settings > Privacy & security > Recommendations & offers",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/Windows/privacy/privacy-settings-for-recommendations-offers-in-windows-11"
+            },
+            {
+              "name": "Microsoft Learn",
+              "url": "https://learn.microsoft.com/en-us/windows/privacy/windows-privacy-compliance-guide"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/windows/privacy/windows-privacy-compliance-guide"
+          }
+        },
+        {
+          "id": "microsoft-windows-offers",
+          "kind": "ads",
+          "name": "Windows tips and ads based on how you use your PC",
+          "what": "Microsoft uses data from your PC to show you tips, ads and suggestions.",
+          "label": "Personalized offers",
+          "starts": "varies",
+          "note": "Windows asks you during setup. Older versions call it Tailored experiences.",
+          "path": "Windows Settings > Privacy & security > Personalized offers",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/Windows/privacy/privacy-settings-for-recommendations-offers-in-windows-11"
+            },
+            {
+              "name": "Microsoft Learn",
+              "url": "https://learn.microsoft.com/en-us/windows/privacy/windows-privacy-compliance-guide"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/windows/privacy/windows-privacy-compliance-guide"
+          }
+        },
+        {
+          "id": "microsoft-windows-suggested",
+          "kind": "ads",
+          "name": "Suggestions inside Windows Settings",
+          "what": "Windows shows Microsoft's suggestions while you change your settings.",
+          "label": "Show me suggested content in the Settings app",
+          "starts": "reported",
+          "path": "Windows Settings > Privacy & security > Recommendations & offers",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/Windows/privacy/privacy-settings-for-recommendations-offers-in-windows-11"
+            },
+            {
+              "name": "Boston.com, 2022",
+              "url": "https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Boston.com, 2022",
+            "url": "https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/"
+          }
+        },
+        {
+          "id": "microsoft-windows-launches",
+          "kind": "tracking",
+          "name": "Windows recording which apps you open",
+          "what": "Windows notes the apps you open to change your Start menu and search results.",
+          "label": "Let Windows improve Start and search results by tracking app launches",
+          "starts": "reported",
+          "path": "Windows Settings > Privacy & security > Recommendations & offers",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Microsoft Support",
+              "url": "https://support.microsoft.com/Windows/privacy/privacy-settings-for-recommendations-offers-in-windows-11"
+            },
+            {
+              "name": "Boston.com, 2022",
+              "url": "https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Boston.com, 2022",
+            "url": "https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/"
+          }
+        },
+        {
+          "id": "microsoft-windows-start",
+          "kind": "ads",
+          "name": "App suggestions in the Start menu",
+          "what": "The Start menu shows tips and apps that Windows wants you to try.",
+          "label": "Show recommendations for tips, shortcuts, new apps, and more",
+          "starts": "unstated",
+          "path": "Windows Settings > Personalization > Start",
+          "link": "",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "PCWorld",
+              "url": "https://www.pcworld.com/article/2545435/windows-pcs-are-full-of-ads-these-9-settings-turn-off-the-worst-ones.html"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "settings": [
+        {
+          "id": "linkedin-training",
+          "kind": "ai",
+          "name": "LinkedIn learning from your posts and profile",
+          "what": "LinkedIn uses your profile and posts to train AI that writes content.",
+          "label": "Data for Generative AI Improvement",
+          "starts": "reported",
+          "note": "Turning it off does not undo training that already happened.",
+          "path": "Settings > Data privacy > Data for Generative AI Improvement",
+          "link": "https://www.linkedin.com/mypreferences/d/settings/data-for-ai-improvement",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "The Register, Oct 2025",
+              "url": "https://www.theregister.com/software/2025/10/27/one-week-to-opt-out-or-be-fodder-for-linkedin-ai-training/1107977"
+            },
+            {
+              "name": "Bitdefender, 2025",
+              "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/linkedin-gives-you-until-monday-to-stop-ai-from-training-on-your-profile"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Bitdefender, 2025",
+            "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/linkedin-gives-you-until-monday-to-stop-ai-from-training-on-your-profile"
+          },
+          "startHere": true
+        },
+        {
+          "id": "linkedin-ads-off",
+          "kind": "ads",
+          "name": "LinkedIn ads following you to other sites",
+          "what": "LinkedIn data is used to show you ads on other sites and apps.",
+          "label": "Ads off LinkedIn",
+          "starts": "reported",
+          "path": "Settings > Advertising data > Ads off LinkedIn",
+          "link": "https://www.linkedin.com/mypreferences/d/settings/ads-beyond-linkedin",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "The Register, Oct 2025",
+              "url": "https://www.theregister.com/software/2025/10/27/one-week-to-opt-out-or-be-fodder-for-linkedin-ai-training/1107977"
+            },
+            {
+              "name": "Seattle Times, 2018",
+              "url": "https://www.seattletimes.com/business/hands-off-my-data-15-more-default-privacy-settings-you-should-change-on-your-tv-cellphone-plan-linkedin-and-more/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Seattle Times, 2018",
+            "url": "https://www.seattletimes.com/business/hands-off-my-data-15-more-default-privacy-settings-you-should-change-on-your-tv-cellphone-plan-linkedin-and-more/"
+          }
+        },
+        {
+          "id": "linkedin-ads-others",
+          "kind": "ads",
+          "name": "LinkedIn using what other companies know about you",
+          "what": "Other companies' data about you is used to choose your LinkedIn ads.",
+          "label": "Data from others for ads",
+          "starts": "reported",
+          "path": "Settings > Advertising data > Data from others for ads",
+          "link": "https://www.linkedin.com/mypreferences/d/settings/ads-interactions-with-business",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "The Register, Oct 2025",
+              "url": "https://www.theregister.com/software/2025/10/27/one-week-to-opt-out-or-be-fodder-for-linkedin-ai-training/1107977"
+            },
+            {
+              "name": "Seattle Times, 2018",
+              "url": "https://www.seattletimes.com/business/hands-off-my-data-15-more-default-privacy-settings-you-should-change-on-your-tv-cellphone-plan-linkedin-and-more/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Seattle Times, 2018",
+            "url": "https://www.seattletimes.com/business/hands-off-my-data-15-more-default-privacy-settings-you-should-change-on-your-tv-cellphone-plan-linkedin-and-more/"
+          }
+        },
+        {
+          "id": "linkedin-ads-measure",
+          "kind": "ads",
+          "name": "LinkedIn measuring what you do after an ad",
+          "what": "LinkedIn tracks what you do after you see an ad.",
+          "label": "Measure ad success",
+          "starts": "unstated",
+          "path": "Settings > Advertising data > Measure ad success",
+          "link": "https://www.linkedin.com/mypreferences/d/settings/ads-related-actions",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "The Register, Oct 2025",
+              "url": "https://www.theregister.com/software/2025/10/27/one-week-to-opt-out-or-be-fodder-for-linkedin-ai-training/1107977"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "linkedin-share",
+          "kind": "ads",
+          "name": "LinkedIn sharing your data with Microsoft for ads",
+          "what": "LinkedIn shares profile, feed and ad data with its owner Microsoft and other partners.",
+          "label": "Share data with affiliates and partners",
+          "starts": "unstated",
+          "path": "Settings > Advertising data > Share data with affiliates and partners",
+          "link": "https://www.linkedin.com/mypreferences/d/settings/share-data-with-select-partners",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "The Register, Oct 2025",
+              "url": "https://www.theregister.com/software/2025/10/27/one-week-to-opt-out-or-be-fodder-for-linkedin-ai-training/1107977"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X (Twitter)",
+      "settings": [
+        {
+          "id": "x-grok",
+          "kind": "ai",
+          "name": "Grok learning from your posts",
+          "what": "X uses your public posts, and what you say to Grok, to train its AI.",
+          "label": "Allow your public data as well as your interactions, inputs, and results with Grok and xAI to be used for training",
+          "starts": "reported",
+          "path": "Settings > Privacy and safety > Data sharing and personalization > Grok & Third-party Collaborators",
+          "link": "https://x.com/settings/grok_settings",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "X Help Center",
+              "url": "https://help.x.com/en/using-x/about-grok"
+            },
+            {
+              "name": "TechCrunch, 2024",
+              "url": "https://techcrunch.com/2024/07/26/heres-how-to-disable-x-twitter-from-using-your-data-to-train-its-grok-ai/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "TechCrunch, 2024",
+            "url": "https://techcrunch.com/2024/07/26/heres-how-to-disable-x-twitter-from-using-your-data-to-train-its-grok-ai/"
+          },
+          "startHere": true
+        },
+        {
+          "id": "x-grok-personal",
+          "kind": "tracking",
+          "name": "Grok using your X data to know you",
+          "what": "Grok uses your X data to shape its answers to you.",
+          "label": "Allow X to personalize your experience with Grok",
+          "starts": "unstated",
+          "path": "Settings > Privacy and safety > Data sharing and personalization > Grok & Third-party Collaborators",
+          "link": "https://x.com/settings/grok_settings",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "X Help Center",
+              "url": "https://help.x.com/en/using-x/about-grok"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "x-ads",
+          "kind": "ads",
+          "name": "X ads based on you",
+          "what": "X uses your activity on and off X to choose your ads.",
+          "label": "Personalized ads",
+          "starts": "reported",
+          "path": "Settings > Privacy and safety > Ads preferences",
+          "link": "https://x.com/settings/account/personalization",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "X Help Center",
+              "url": "https://help.x.com/en/safety-and-security/privacy-controls-for-tailored-ads"
+            },
+            {
+              "name": "UK competition authority study, 2020",
+              "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "UK competition authority study, 2020",
+            "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+          }
+        },
+        {
+          "id": "x-identity",
+          "kind": "tracking",
+          "name": "X linking you across devices",
+          "what": "X guesses which other devices and accounts are yours.",
+          "label": "Personalize based on your inferred identity",
+          "starts": "unstated",
+          "path": "Settings > Privacy and safety > Personalization and data",
+          "link": "https://x.com/settings/account/personalization",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "X Help Center",
+              "url": "https://help.x.com/en/about-personalization-across-your-devices"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "x-partners",
+          "kind": "ads",
+          "name": "X sharing your data with business partners",
+          "what": "X shares extra information about you with companies it works with.",
+          "label": "Allow additional information sharing with business partners",
+          "starts": "unstated",
+          "path": "Settings > Privacy and safety > Personalization and data",
+          "link": "https://x.com/settings/account/personalization",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "X Help Center",
+              "url": "https://help.x.com/en/safety-and-security/data-through-partnerships"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon, Alexa and Ring",
+      "settings": [
+        {
+          "id": "amazon-ads",
+          "kind": "ads",
+          "name": "Amazon ads based on you",
+          "what": "Amazon uses your activity to choose ads for you, on Amazon and on other sites.",
+          "label": "Show me interest-based ads provided by Amazon",
+          "starts": "unstated",
+          "path": "Advertising preferences > Do not show me interest-based ads",
+          "link": "https://www.amazon.com/adprefs",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "Technobezz, 2026",
+              "url": "https://www.technobezz.com/how-to-turn-off-personalized-ads-amazon"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startHere": true
+        },
+        {
+          "id": "amazon-alexa",
+          "kind": "ai",
+          "name": "Alexa recordings helping to improve Alexa",
+          "what": "Amazon uses some of your voice recordings to improve Alexa.",
+          "label": "Use of voice recordings",
+          "starts": "unstated",
+          "note": "Your requests still go to Amazon's cloud.",
+          "path": "Alexa app > More > Alexa Privacy > Manage Your Alexa Data > Help improve Alexa",
+          "link": "",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "Proton, Oct 2026",
+              "url": "https://proton.me/blog/amazon-ai-training"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "amazon-sidewalk",
+          "kind": "tracking",
+          "name": "Ring and Echo sharing your internet with neighbors",
+          "what": "Your device can carry a little internet traffic for other people's devices nearby. Amazon sets a monthly limit.",
+          "label": "Amazon Sidewalk",
+          "starts": "on",
+          "who": "Devices that support Sidewalk",
+          "path": "Ring app > menu > Control Center > Amazon Sidewalk. On Echo: Alexa app > More > Settings > Account Settings > Amazon Sidewalk",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Ring Support",
+              "url": "https://ring.com/support/articles/nzhv0/Amazon-Sidewalk-for-Ring-devices"
+            },
+            {
+              "name": "Boston.com, 2022",
+              "url": "https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Ring Support",
+            "url": "https://ring.com/support/articles/nzhv0/Amazon-Sidewalk-for-Ring-devices"
+          }
+        },
+        {
+          "id": "amazon-search-party",
+          "kind": "tracking",
+          "name": "Ring cameras joining neighborhood searches",
+          "what": "AI checks your outdoor camera's recordings for lost dogs, and for signs of wildfire. Ring asks you before it shares a video.",
+          "label": "Search Party",
+          "starts": "reported",
+          "who": "US and UK, outdoor cameras",
+          "path": "Ring app > menu > Control Center > Search Party",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Ring Support",
+              "url": "https://ring.com/support/articles/pkhj7/search-party"
+            },
+            {
+              "name": "Popular Science, Feb 2026",
+              "url": "https://www.popsci.com/diy/how-to-turn-off-ring-search-party/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Popular Science, Feb 2026",
+            "url": "https://www.popsci.com/diy/how-to-turn-off-ring-search-party/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "iPhone and Mac",
+      "settings": [
+        {
+          "id": "apple-ads",
+          "kind": "ads",
+          "name": "Apple ads based on you",
+          "what": "Apple uses your information to choose ads in the App Store, Apple News and Stocks.",
+          "label": "Personalized Ads",
+          "starts": "varies",
+          "note": "Since iOS 15 your iPhone asks you. Before that it was on without asking, 9to5Mac reported.",
+          "path": "Settings > Privacy & Security > Apple Advertising",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Apple Support",
+              "url": "https://support.apple.com/en-us/105131"
+            },
+            {
+              "name": "9to5Mac, 2021",
+              "url": "https://9to5mac.com/2021/09/02/apple-personalized-ads-targeting-ios-15/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "9to5Mac, 2021",
+            "url": "https://9to5mac.com/2021/09/02/apple-personalized-ads-targeting-ios-15/"
+          }
+        },
+        {
+          "id": "apple-visual-search",
+          "kind": "tracking",
+          "name": "Photos checking your pictures with Apple",
+          "what": "Photos sends Apple encrypted data made from your pictures, so you can search them for landmarks. Apple says it can't read it, and that the pictures stay on your device.",
+          "label": "Enhanced Visual Search",
+          "starts": "reported",
+          "path": "Settings > Apps > Photos > Enhanced Visual Search",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Apple Support",
+              "url": "https://support.apple.com/en-us/122033"
+            },
+            {
+              "name": "9to5Mac, Dec 2024",
+              "url": "https://9to5mac.com/2024/12/30/enhanced-visual-search-shares-your-photos-with-apple-by-default-to-identify-landmarks/"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "9to5Mac, Dec 2024",
+            "url": "https://9to5mac.com/2024/12/30/enhanced-visual-search-shares-your-photos-with-apple-by-default-to-identify-landmarks/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "settings": [
+        {
+          "id": "tiktok-ads",
+          "kind": "ads",
+          "name": "TikTok ads based on other sites and apps",
+          "what": "TikTok uses what you do outside TikTok to choose your ads.",
+          "label": "Targeted ads",
+          "starts": "unstated",
+          "note": "In some regions it is called Using Off-TikTok activity for ad targeting.",
+          "path": "Profile > menu > Settings and privacy > Ads > Targeted ads",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "TikTok Support",
+              "url": "https://support.tiktok.com/en/account-and-privacy/personalized-ads-and-data/targeted-ads"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "settings": [
+        {
+          "id": "snapchat-audience",
+          "kind": "ads",
+          "name": "Snapchat ads from advertisers' lists",
+          "what": "Advertisers give Snapchat lists of people, and you may be on one.",
+          "label": "Audience-Based",
+          "starts": "reported",
+          "path": "Profile > Settings > My Account > Manage My Account > Ad Preferences",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Snapchat Support",
+              "url": "https://help.snapchat.com/hc/en-us/articles/7012345515796-Understanding-Ads-on-Snapchat"
+            },
+            {
+              "name": "UK competition authority study, 2020",
+              "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "UK competition authority study, 2020",
+            "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+          }
+        },
+        {
+          "id": "snapchat-activity",
+          "kind": "ads",
+          "name": "Snapchat ads based on other sites and apps",
+          "what": "Snapchat uses what you do outside Snapchat to choose your ads.",
+          "label": "Activity-Based",
+          "starts": "reported",
+          "path": "Profile > Settings > My Account > Manage My Account > Ad Preferences",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Snapchat Support",
+              "url": "https://help.snapchat.com/hc/en-us/articles/7012345515796-Understanding-Ads-on-Snapchat"
+            },
+            {
+              "name": "UK competition authority study, 2020",
+              "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "UK competition authority study, 2020",
+            "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+          }
+        },
+        {
+          "id": "snapchat-networks",
+          "kind": "ads",
+          "name": "Snapchat sharing data with ad networks",
+          "what": "Snapchat gives ad networks details like your IP address and ad ID.",
+          "label": "Third-Party Ad Networks",
+          "starts": "reported",
+          "path": "Profile > Settings > My Account > Manage My Account > Ad Preferences",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Snapchat Support",
+              "url": "https://help.snapchat.com/hc/en-us/articles/7012345515796-Understanding-Ads-on-Snapchat"
+            },
+            {
+              "name": "UK competition authority study, 2020",
+              "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "UK competition authority study, 2020",
+            "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "settings": [
+        {
+          "id": "pinterest-training",
+          "kind": "ai",
+          "name": "Pinterest learning from your pins",
+          "what": "Pinterest uses what you save and upload to train its image AI.",
+          "label": "Use your data to train Pinterest Canvas",
+          "starts": "reported",
+          "note": "Always off for people under 18. Press Save after you change it.",
+          "path": "Settings > Privacy and data",
+          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Pinterest Help",
+              "url": "https://help.pinterest.com/en/article/manage-genai-settings"
+            },
+            {
+              "name": "Redact, Sept 2026",
+              "url": "https://redact.dev/blog/pinterest-ai-opt-out-guide"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Redact, Sept 2026",
+            "url": "https://redact.dev/blog/pinterest-ai-opt-out-guide"
+          }
+        },
+        {
+          "id": "pinterest-partner",
+          "kind": "ads",
+          "name": "Pinterest ads based on partners' data",
+          "what": "Pinterest uses what its partners know about you to choose your ads.",
+          "label": "Use of partner info",
+          "starts": "reported",
+          "path": "Settings > Privacy and data",
+          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Pinterest Help",
+              "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
+            },
+            {
+              "name": "UK competition authority study, 2020",
+              "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "UK competition authority study, 2020",
+            "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
+          }
+        },
+        {
+          "id": "pinterest-visits",
+          "kind": "ads",
+          "name": "Pinterest using the sites you visit",
+          "what": "Pinterest uses what its browser extension and widgets collect on other sites and apps, also for ads.",
+          "label": "Use info from sites you visit",
+          "starts": "unstated",
+          "path": "Settings > Privacy and data",
+          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Pinterest Help",
+              "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "pinterest-off",
+          "kind": "ads",
+          "name": "Pinterest data used for ads elsewhere",
+          "what": "Pinterest shares your information so advertisers can reach you on other sites and apps.",
+          "label": "Ads off Pinterest",
+          "starts": "unstated",
+          "note": "Always off in the EU.",
+          "path": "Settings > Privacy and data",
+          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Pinterest Help",
+              "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "pinterest-reporting",
+          "kind": "ads",
+          "name": "Pinterest telling advertisers what you did",
+          "what": "Pinterest shares information about you with advertisers, so they can see how their ads did.",
+          "label": "Activity for ads reporting",
+          "starts": "unstated",
+          "note": "Always off in the EU.",
+          "path": "Settings > Privacy and data",
+          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Pinterest Help",
+              "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "pinterest-sharing",
+          "kind": "ads",
+          "name": "Pinterest sharing your activity with partners",
+          "what": "Pinterest shares information about you with its partners, to improve the ads you see on Pinterest.",
+          "label": "Sharing info with partners",
+          "starts": "unstated",
+          "note": "Does not apply in the EU.",
+          "path": "Settings > Privacy and data",
+          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Pinterest Help",
+              "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "settings": [
+        {
+          "id": "reddit-ads",
+          "kind": "ads",
+          "name": "Reddit ads based on you",
+          "what": "Reddit uses your votes, comments and browsing, plus data from partners, to choose your ads.",
+          "label": "Personalize ads on Reddit based on your activity on Reddit",
+          "starts": "unstated",
+          "note": "Only some countries get this switch.",
+          "path": "Settings > Privacy",
+          "link": "https://www.reddit.com/settings/privacy",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Reddit Help",
+              "url": "https://support.reddithelp.com/hc/en-us/articles/12731820767764-Control-the-ads-you-see-on-Reddit"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "settings": [
+        {
+          "id": "discord-personal",
+          "kind": "tracking",
+          "name": "Discord using your activity to know you",
+          "what": "Discord uses what you do to shape what it shows you.",
+          "label": "Use data to personalize my Discord experience",
+          "starts": "varies",
+          "note": "Discord says how it starts depends on your age or region.",
+          "path": "User Settings > Data & Privacy",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Discord Support",
+              "url": "https://support.discord.com/hc/en-us/articles/21865322754327-Data-Used-to-Personalize-Discord"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Discord Support",
+            "url": "https://support.discord.com/hc/en-us/articles/21865322754327-Data-Used-to-Personalize-Discord"
+          }
+        },
+        {
+          "id": "discord-sponsored",
+          "kind": "ads",
+          "name": "Discord ads based on your activity",
+          "what": "Discord uses what you do on Discord to choose its sponsored content.",
+          "label": "Use my Discord activity to personalize Sponsored Content",
+          "starts": "unstated",
+          "path": "User Settings > Data & Privacy > Sponsored Content",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Discord Support",
+              "url": "https://support.discord.com/hc/en-us/articles/22225542459415-Data-Used-for-Sponsored-Content-on-Discord"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "discord-third",
+          "kind": "ads",
+          "name": "Discord ads based on other companies' data",
+          "what": "Discord uses data from other companies to choose its sponsored content.",
+          "label": "Use third-party data to personalize sponsored content",
+          "starts": "unstated",
+          "path": "User Settings > Data & Privacy > Sponsored Content",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Discord Support",
+              "url": "https://support.discord.com/hc/en-us/articles/22225542459415-Data-Used-for-Sponsored-Content-on-Discord"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "settings": [
+        {
+          "id": "twitch-training",
+          "kind": "ai",
+          "name": "Amazon's AI learning from your Twitch channel",
+          "what": "Amazon, which owns Twitch, uses your channel's content to train AI.",
+          "label": "Training for Generative AI",
+          "starts": "reported",
+          "note": "This covers your own channel. What you type in someone else's chat follows their setting, Proton reported.",
+          "path": "Settings > Security and Privacy > Training for Generative AI",
+          "link": "https://www.twitch.tv/settings/security",
+          "basis": "news",
+          "sources": [
+            {
+              "name": "Malwarebytes, Aug 2026",
+              "url": "https://www.malwarebytes.com/blog/ai/2026/08/twitch-wants-your-content-for-amazon-ai-training-heres-how-to-opt-out"
+            },
+            {
+              "name": "TechCrunch, Aug 2026",
+              "url": "https://techcrunch.com/2026/08/12/amazon-will-train-on-twitch-streamers-content-by-default-unless-they-opt-out/"
+            },
+            {
+              "name": "Proton, Oct 2026",
+              "url": "https://proton.me/blog/amazon-ai-training"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Malwarebytes, Aug 2026",
+            "url": "https://www.malwarebytes.com/blog/ai/2026/08/twitch-wants-your-content-for-amazon-ai-training-heres-how-to-opt-out"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "settings": [
+        {
+          "id": "spotify-ads",
+          "kind": "ads",
+          "name": "Spotify ads based on other companies' data",
+          "what": "Spotify uses data from other companies to choose your ads. You still hear ads.",
+          "label": "Tailored ads",
+          "starts": "unstated",
+          "who": "Free plan",
+          "path": "Account > Privacy",
+          "link": "https://www.spotify.com/account/privacy/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Spotify Support",
+              "url": "https://support.spotify.com/us/article/data-rights-and-privacy-settings/"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "settings": [
+        {
+          "id": "netflix-behavior",
+          "kind": "ads",
+          "name": "Netflix ads based on you",
+          "what": "Netflix uses what you do on other companies' sites and apps to choose your ads.",
+          "label": "Behavioral Advertising",
+          "starts": "unstated",
+          "who": "Accounts that Netflix offers it to, set for each profile",
+          "path": "Account > your profile > Privacy and data settings",
+          "link": "https://www.netflix.com/account",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Netflix Help Center",
+              "url": "https://help.netflix.com/en/node/100637"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "netflix-matched",
+          "kind": "ads",
+          "name": "Netflix matching you with other companies",
+          "what": "Netflix shares coded contact details with other companies, so it can reach you with its own ads elsewhere.",
+          "label": "Matched Identifier Communications",
+          "starts": "unstated",
+          "who": "Set for each profile",
+          "path": "Account > your profile > Privacy and data settings",
+          "link": "https://www.netflix.com/account",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Netflix Help Center",
+              "url": "https://help.netflix.com/en/node/100637"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal and Venmo",
+      "settings": [
+        {
+          "id": "paypal-shopping",
+          "kind": "ads",
+          "name": "PayPal sharing what you like with stores",
+          "what": "PayPal shares products and offers you might like with stores.",
+          "label": "Personalized shopping",
+          "starts": "reported",
+          "path": "Settings > Data & Privacy > Personalized shopping",
+          "link": "https://paypal.com/myaccount/privacy/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "PayPal Help Center",
+              "url": "https://www.paypal.com/us/cshelp/article/how-do-i-manage-my-personal-data-and-privacy-settings-on-my-paypal-account-help337"
+            },
+            {
+              "name": "TechRadar, Oct 2024",
+              "url": "https://www.techradar.com/computing/cyber-security/paypal-is-set-to-share-your-data-with-third-party-merchants-unless-you-do-this"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "TechRadar, Oct 2024",
+            "url": "https://www.techradar.com/computing/cyber-security/paypal-is-set-to-share-your-data-with-third-party-merchants-unless-you-do-this"
+          },
+          "startHere": true
+        },
+        {
+          "id": "paypal-marketing",
+          "kind": "ads",
+          "name": "PayPal offers based on you",
+          "what": "PayPal shows you offers based on your interests, on PayPal and elsewhere.",
+          "label": "Interest-based marketing",
+          "starts": "unstated",
+          "path": "Settings > Data & Privacy > Interest-based marketing",
+          "link": "https://paypal.com/myaccount/privacy/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "PayPal Help Center",
+              "url": "https://www.paypal.com/us/cshelp/article/how-do-i-manage-my-personal-data-and-privacy-settings-on-my-paypal-account-help337"
+            }
+          ],
+          "checked": "2026-12-25"
+        },
+        {
+          "id": "paypal-venmo",
+          "kind": "public",
+          "name": "Venmo showing your payments to others",
+          "what": "Other people can see who you paid and the note you wrote.",
+          "label": "Privacy",
+          "starts": "reported",
+          "note": "Payments started public until May 2026. New users now start with friends only. Older accounts should check.",
+          "who": "US",
+          "path": "Venmo app > Me > gear icon > Privacy > Private",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Venmo Help Center",
+              "url": "https://help.venmo.com/cs/articles/changing-payment-privacy-hiding-past-payments-vhel191"
+            },
+            {
+              "name": "9to5Mac, May 2026",
+              "url": "https://9to5mac.com/2026/05/11/venmo-privacy-finally-being-fixed-eight-years-after-alarming-fails"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "9to5Mac, May 2026",
+            "url": "https://9to5mac.com/2026/05/11/venmo-privacy-finally-being-fixed-eight-years-after-alarming-fails"
+          }
+        }
+      ]
+    },
+    {
+      "id": "strava",
+      "name": "Strava",
+      "settings": [
+        {
+          "id": "strava-improve",
+          "kind": "ai",
+          "name": "Strava using your workouts for maps and AI",
+          "what": "Your activities help build Strava's public heatmap and its AI features.",
+          "label": "Product Improvements",
+          "starts": "on",
+          "note": "Strava's list of starting settings uses the older name, Aggregated Data Usage.",
+          "path": "Settings > Privacy controls > Product Improvements",
+          "link": "https://www.strava.com/settings/privacy",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Strava Support",
+              "url": "https://support.strava.com/hc/en-us/articles/360015677851-Aggregated-Data-Usage-Privacy-Controls"
+            },
+            {
+              "name": "Strava Community Hub",
+              "url": "https://communityhub.strava.com/insider-journal-9/what-are-my-default-settings-when-i-create-a-strava-account-1517"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Strava Community Hub",
+            "url": "https://communityhub.strava.com/insider-journal-9/what-are-my-default-settings-when-i-create-a-strava-account-1517"
+          }
+        },
+        {
+          "id": "strava-photos",
+          "kind": "public",
+          "name": "Strava showing your photos on routes",
+          "what": "Photos from your public activities can appear on Strava's route pages.",
+          "label": "Public Photos on Routes",
+          "starts": "on",
+          "path": "Settings > Privacy controls",
+          "link": "https://www.strava.com/settings/privacy",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Strava Support",
+              "url": "https://support.strava.com/hc/en-us/articles/12364262598669-Public-Photos-on-Routes"
+            },
+            {
+              "name": "Strava Community Hub",
+              "url": "https://communityhub.strava.com/insider-journal-9/what-are-my-default-settings-when-i-create-a-strava-account-1517"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Strava Community Hub",
+            "url": "https://communityhub.strava.com/insider-journal-9/what-are-my-default-settings-when-i-create-a-strava-account-1517"
+          }
+        },
+        {
+          "id": "strava-activities",
+          "kind": "public",
+          "name": "Strava showing your activities to everyone",
+          "what": "Anyone can see your activities unless you change who they are for.",
+          "label": "Activities",
+          "starts": "on",
+          "note": "Starts as Everyone for adults.",
+          "path": "Settings > Privacy controls > Activities",
+          "link": "https://www.strava.com/settings/privacy",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Strava Community Hub",
+              "url": "https://communityhub.strava.com/insider-journal-9/what-are-my-default-settings-when-i-create-a-strava-account-1517"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Strava Community Hub",
+            "url": "https://communityhub.strava.com/insider-journal-9/what-are-my-default-settings-when-i-create-a-strava-account-1517"
+          }
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub Copilot",
+      "group": "Work and creative tools",
+      "settings": [
+        {
+          "id": "github-training",
+          "kind": "ai",
+          "name": "GitHub Copilot learning from your code",
+          "what": "GitHub uses what you type into Copilot, and the code around it, to train AI.",
+          "label": "Allow GitHub to use my data for AI model training",
+          "starts": "on",
+          "note": "Since 24 April 2026. Business and Enterprise accounts are not included.",
+          "who": "Copilot Free, Pro, Pro+ and Max",
+          "path": "Profile picture > Copilot settings > Disabled",
+          "link": "https://github.com/settings/copilot",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "GitHub blog, Mar 2026",
+              "url": "https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/"
+            },
+            {
+              "name": "GitHub Docs",
+              "url": "https://docs.github.com/copilot/how-tos/manage-your-account/managing-copilot-policies-as-an-individual-subscriber"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "GitHub blog, Mar 2026",
+            "url": "https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe",
+      "group": "Work and creative tools",
+      "settings": [
+        {
+          "id": "adobe-content",
+          "kind": "tracking",
+          "name": "Adobe analyzing your cloud files",
+          "what": "Adobe studies files you keep on its servers to improve its products.",
+          "label": "Content analysis for product improvement",
+          "starts": "reported",
+          "note": "Adobe says it does not use them to train generative AI, except work you submit to Adobe Stock. Business and school accounts are off.",
+          "who": "Personal accounts",
+          "path": "Adobe account > Data and privacy > Content analysis",
+          "link": "https://account.adobe.com/privacy",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Adobe Help",
+              "url": "https://helpx.adobe.com/account/individual/terms-policies-and-regulations/content-analysis-faq.html"
+            },
+            {
+              "name": "Windows Central, 2023",
+              "url": "https://www.windowscentral.com/software-apps/adobe-is-saying-screw-you-to-creators-by-turning-content-analysis-on-by-default"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Windows Central, 2023",
+            "url": "https://www.windowscentral.com/software-apps/adobe-is-saying-screw-you-to-creators-by-turning-content-analysis-on-by-default"
+          }
+        },
+        {
+          "id": "adobe-usage",
+          "kind": "tracking",
+          "name": "Adobe recording how you use its apps",
+          "what": "Adobe collects which features you use, details of your device and crash logs.",
+          "label": "Desktop app usage",
+          "starts": "unstated",
+          "who": "Personal accounts",
+          "path": "Adobe account > Data and privacy > Desktop app usage",
+          "link": "https://account.adobe.com/privacy",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Adobe app usage FAQ",
+              "url": "https://www.adobe.com/privacy/app-usage-info-faq.html"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "group": "Work and creative tools",
+      "settings": [
+        {
+          "id": "canva-content",
+          "kind": "ai",
+          "name": "Canva's AI learning from your designs",
+          "what": "Canva uses your designs to improve its AI features.",
+          "label": "AI-powered features can learn and improve with your content",
+          "starts": "unstated",
+          "note": "Business, Enterprise and Education accounts can't change it, and Canva says it does not use Business and Enterprise content.",
+          "path": "Settings > Privacy controls",
+          "link": "https://www.canva.com/settings/privacy-preferences",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Canva Trust Center",
+              "url": "https://www.canva.com/trust/privacy/"
+            },
+            {
+              "name": "Redact, Dec 2026",
+              "url": "https://redact.dev/blog/canva-ai-training-opt-out"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "group": "Work and creative tools",
+      "settings": [
+        {
+          "id": "figma-training",
+          "kind": "ai",
+          "name": "Figma's AI learning from your designs",
+          "what": "Figma uses your team's files to train its AI.",
+          "label": "Content training",
+          "starts": "on",
+          "note": "Organization and Enterprise plans start off.",
+          "who": "Starter and Professional teams, changed by an admin",
+          "path": "Team > Settings (Admin on Professional) > AI > Content training",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Figma Help Center",
+              "url": "https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Figma Help Center",
+            "url": "https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "group": "Work and creative tools",
+      "settings": [
+        {
+          "id": "grammarly-training",
+          "kind": "ai",
+          "name": "Grammarly learning from your writing",
+          "what": "Grammarly uses what you write to train its AI.",
+          "label": "Data Training",
+          "starts": "on",
+          "note": "On a Pro plan, use account.grammarly.com/admin/data_settings.",
+          "who": "Free, Premium and single-user Pro",
+          "path": "Account > Privacy > Data Training",
+          "link": "https://account.grammarly.com/security/privacy",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Grammarly Support",
+              "url": "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Grammarly Support",
+            "url": "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
+          }
+        }
+      ]
+    },
+    {
+      "id": "atlassian",
+      "name": "Jira and Confluence",
+      "group": "Work and creative tools",
+      "settings": [
+        {
+          "id": "atlassian-training",
+          "kind": "ai",
+          "name": "Atlassian's AI learning from Jira and Confluence",
+          "what": "Atlassian uses content from your team's Jira and Confluence to improve its AI.",
+          "label": "In-app data contribution",
+          "starts": "on",
+          "note": "Since 17 August 2026. Premium and Enterprise plans start off. A second setting, for metadata, can't be turned off below the Enterprise plan.",
+          "who": "Free and Standard plans, changed by an admin",
+          "path": "Atlassian Administration > Security > Data contribution",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Atlassian Support",
+              "url": "https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings/"
+            },
+            {
+              "name": "Atlassian FAQ",
+              "url": "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Atlassian Support",
+            "url": "https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "group": "Other AI apps",
+      "settings": [
+        {
+          "id": "perplexity-training",
+          "kind": "ai",
+          "name": "Perplexity learning from your searches",
+          "what": "Perplexity uses your questions to train AI and improve its search.",
+          "label": "AI data retention",
+          "starts": "on",
+          "who": "Free, Pro and Max",
+          "path": "Settings > Preferences > Artificial Intelligence > AI data retention",
+          "link": "https://www.perplexity.ai/account/preferences",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Perplexity Help Center",
+              "url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Perplexity Help Center",
+            "url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "Grok app",
+      "group": "Other AI apps",
+      "settings": [
+        {
+          "id": "grok-training",
+          "kind": "ai",
+          "name": "The Grok app learning from your chats",
+          "what": "xAI may use what you say to Grok to train its models.",
+          "label": "Improve the model",
+          "starts": "unstated",
+          "note": "This is separate from the Grok switch on X.",
+          "path": "Settings > Data > Improve the model. In the phone app: Settings > Data Controls",
+          "link": "https://grok.com/",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "xAI consumer FAQ",
+              "url": "https://x.ai/legal/faq"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "group": "Other AI apps",
+      "settings": [
+        {
+          "id": "mistral-training",
+          "kind": "ai",
+          "name": "Mistral learning from your chats",
+          "what": "Mistral uses your chats to train its models.",
+          "label": "Allow your interactions to be used to train our models",
+          "starts": "on",
+          "note": "Enterprise plans start off.",
+          "who": "Individual plans",
+          "path": "Admin panel > Vibe > Privacy",
+          "link": "https://admin.mistral.ai",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Mistral Help Center",
+              "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Mistral Help Center",
+            "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
+          }
+        }
+      ]
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "settings": [
+        {
+          "id": "firefox-shortcuts",
+          "kind": "ads",
+          "name": "Sponsored shortcuts on Firefox's home page",
+          "what": "Some of the shortcuts on a new tab are ads.",
+          "label": "Sponsored shortcuts",
+          "starts": "on",
+          "note": "Mozilla says this is the starting setup in some regions.",
+          "path": "Settings > Home > Sponsored shortcuts",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Mozilla Support",
+              "url": "https://support.mozilla.org/en-US/kb/sponsor-privacy"
+            }
+          ],
+          "checked": "2026-12-25",
+          "startsSource": {
+            "name": "Mozilla Support",
+            "url": "https://support.mozilla.org/en-US/kb/sponsor-privacy"
+          }
+        },
+        {
+          "id": "firefox-telemetry",
+          "kind": "tracking",
+          "name": "Firefox sending usage data to Mozilla",
+          "what": "Firefox sends information about how it runs on your device. It does not include the sites you visit.",
+          "label": "Send technical and interaction data to Mozilla",
+          "starts": "unstated",
+          "path": "Settings > Privacy & Security > Firefox data collection and use",
+          "link": "",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "Mozilla Support",
+              "url": "https://support.mozilla.org/en-US/kb/technical-and-interaction-data"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "settings": [
+        {
+          "id": "ebay-training",
+          "kind": "ai",
+          "name": "eBay's AI learning from your data",
+          "what": "eBay uses personal data to develop and train AI.",
+          "label": "Use personal data for AI development and training",
+          "starts": "unstated",
+          "note": "eBay's page names people in the EEA, the UK and Switzerland. It shows the switch at Yes before you sign in.",
+          "path": "Account settings > AI development and training preferences",
+          "link": "https://accountsettings.ebay.com/ai-preferences",
+          "basis": "company",
+          "sources": [
+            {
+              "name": "eBay settings page",
+              "url": "https://accountsettings.ebay.com/ai-preferences"
+            }
+          ],
+          "checked": "2026-12-25"
+        }
+      ]
+    }
+  ],
+  "noSwitch": [
+    {
+      "name": "Meta AI training on public posts",
+      "text": "In the EU and the UK you can send Meta a form to object. In the US there is no switch. Fast Company suggests sharing with friends only, since public posts are what Meta uses.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2240136/how-to-limit-instragram-from-using-data-for-ai-ads/"
+        },
+        {
+          "name": "Tom's Guide, July 2026",
+          "url": "https://www.tomsguide.com/ai/i-checked-the-privacy-settings-of-every-major-ai-chatbot-heres-how-they-actually-compare"
+        },
+        {
+          "name": "Fast Company, Dec 2026",
+          "url": "https://www.fastcompany.com/91647258/turn-off-ai-training-google-microsoft-adobe-x-meta"
+        }
+      ]
+    },
+    {
+      "name": "Slack's shared AI models",
+      "text": "Slack uses workspace data to improve things like channel and emoji suggestions. Only a workspace owner can stop it, by email. Slack says it does not train generative AI on customer data unless the customer agrees.",
+      "sources": [
+        {
+          "name": "Slack privacy principles",
+          "url": "https://slack.com/trust/data-management/privacy-principles"
+        }
+      ]
+    },
+    {
+      "name": "Atlassian metadata on Free, Standard and Premium",
+      "text": "Only Enterprise plans can turn this off.",
+      "sources": [
+        {
+          "name": "Atlassian FAQ",
+          "url": "https://www.atlassian.com/trust/ai/data-contribution/faqs"
+        }
+      ]
+    }
+  ]
+}
