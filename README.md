@@ -12,7 +12,7 @@
 78 switches in 30 apps and services. Free, with nothing to install.
 
 1. **Find your app** in [the list](#every-app).
-2. **Press "Open it"** and turn the switch off.
+2. **Press "Open it"**, or follow the steps, and turn the switch off.
 3. **Count your score.** How many were on? The [score page](#get-your-score) counts for you.
 
 ## Start with these 10
@@ -34,7 +34,11 @@ Only have ten minutes? Do these ten.
 
 The score page asks you about each switch and gives you a result to share, like "12 of 20 were on".
 
-It is one file: [`docs/index.html`](docs/index.html). Download it and open it in your browser. Your answers stay on your device.
+It is one file: [`docs/index.html`](docs/index.html). Press the download button there, then open the file in your browser. Your answers stay on your device.
+
+<img alt="An example result picture: 16 of 24 switches for ads, tracking and AI training were on in my apps." src="docs/example-score.png" width="480">
+
+*An example result.*
 
 ## Every app
 
@@ -44,7 +48,7 @@ It is one file: [`docs/index.html`](docs/index.html). Download it and open it in
 
 - **On** means the company says the switch starts on.
 - **On, says…** means a news site, a study or a guide reported it. The link shows which one. Some are a few years old, so check yours.
-- **It depends** means the company asks you first, or it changes with your age or country.
+- **It depends** means the company asks you first, or it changes with your age, country or older settings.
 - **Company doesn’t say** means we found no clear answer. Look at yours.
 - **†** means we could not read the company's own help page. The steps come from the source shown.
 
@@ -55,7 +59,7 @@ It is one file: [`docs/index.html`](docs/index.html). Download it and open it in
 | **Gemini learning from your chats**<br>Google uses your Gemini chats, and the files you attach, to train its AI. People also review some chats.<br>*Starts on for people 18 or over.* | **On** | [**Open it**](https://myactivity.google.com/product/gemini)<br>Gemini > Settings > Gemini History > untick the chat content box<br>Switch: *Chat content including text & attachments* | [Gemini Apps Help](https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop) |
 | **Gemini saving your chats**<br>Gemini keeps your chats in your Google Account for 18 months.<br>*Starts on for people 18 or over.* | **On** | [**Open it**](https://myactivity.google.com/product/gemini)<br>Gemini > Settings > Gemini History > Turn off | [Gemini Apps Help](https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop) |
 | **Google learning from your searches**<br>Google uses what you do in Search, Maps and Shopping to train its AI.<br>*New switch, announced on 30 November 2026 and still reaching accounts. If you don't see it yet, turning off the history below also stops the training.* | Company doesn’t say | [**Open it**](https://myactivity.google.com/search-services/settings)<br>Search Services History > untick the model training box<br>Switch: *Allow model training with your Search Services History* | [Google Search Help](https://support.google.com/websearch/answer/17024959?hl=en)<br>[Google blog](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)<br>[Malwarebytes, Dec 2026](https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training) |
-| **Google saving your searches**<br>Google keeps your activity in Search, Maps, Shopping, Flights, Hotels, Translate and News.<br>*If your older Web & App Activity was off, this starts off too.* | **On**, says [Tom's Guide, June 2026](https://tomsguide.com/ai/google-just-changed-a-major-privacy-setting-heres-the-switch-i-turned-off-immediately) | [**Open it**](https://myactivity.google.com/search-services/settings)<br>Search Services History > Turn off | [Google Search Help](https://support.google.com/websearch/answer/17024959?hl=en)<br>[Google Search Help](https://support.google.com/websearch/answer/17025248?hl=en) |
+| **Google saving your searches**<br>Google keeps your activity in Search, Maps, Shopping, Flights, Hotels, Translate and News.<br>*It copies your older Web & App Activity setting. If that was on, this is on.* | It depends | [**Open it**](https://myactivity.google.com/search-services/settings)<br>Search Services History > Turn off | [Google Search Help](https://support.google.com/websearch/answer/17024959?hl=en)<br>[Google Search Help](https://support.google.com/websearch/answer/17025248?hl=en) |
 | **Google shaping results around you**<br>Google uses what it has saved about you to change the results you see. | **On**, says [Proton, Aug 2026](https://proton.me/blog/google-privacy-settings) | [**Open it**](https://google.com/search-personalization)<br>Data & privacy > Personalization settings<br>Switch: *Search Services Personalization* | [Google Search Help](https://support.google.com/websearch/answer/17025248?hl=en) |
 | **Google saving what you do in its apps**<br>Google keeps activity from its apps and services, with details like device type and rough location. | Company doesn’t say | [**Open it**](https://myaccount.google.com/activitycontrols)<br>Web & App Activity > Turn off | [Google Account Help](https://support.google.com/accounts/answer/54068?hl=en) |
 | **YouTube saving what you watch**<br>YouTube keeps the videos you watch and uses them to choose what to recommend. | Company doesn’t say | [**Open it**](https://myactivity.google.com/product/youtube)<br>My Activity > YouTube > Controls > Turn off<br>Switch: *YouTube History* | [YouTube Help](https://support.google.com/youtube/answer/95725) |
@@ -126,7 +130,7 @@ It is one file: [`docs/index.html`](docs/index.html). Download it and open it in
 |---|---|---|---|
 | **Grok learning from your posts**<br>X uses your public posts, and what you say to Grok, to train its AI. | **On**, says [TechCrunch, 2024](https://techcrunch.com/2024/07/26/heres-how-to-disable-x-twitter-from-using-your-data-to-train-its-grok-ai/) | [**Open it**](https://x.com/settings/grok_settings)<br>Settings > Privacy and safety > Data sharing and personalization > Grok & Third-party Collaborators<br>Switch: *Allow your public data as well as your interactions, inputs, and results with Grok and xAI to be used for training* | [X Help Center](https://help.x.com/en/using-x/about-grok) |
 | **Grok using your X data to know you**<br>Grok uses your X data to shape its answers to you. | Company doesn’t say | [**Open it**](https://x.com/settings/grok_settings)<br>Settings > Privacy and safety > Data sharing and personalization > Grok & Third-party Collaborators<br>Switch: *Allow X to personalize your experience with Grok* | [X Help Center](https://help.x.com/en/using-x/about-grok) |
-| **X ads based on you**<br>X uses your activity on and off X to choose your ads. | **On**, says [UK competition authority study, 2020](https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf) | [**Open it**](https://x.com/settings/account/personalization)<br>Settings > Privacy and safety > Ads preferences<br>Switch: *Personalized ads* | [X Help Center](https://help.x.com/en/safety-and-security/privacy-controls-for-tailored-ads) |
+| **X ads based on you**<br>X uses your activity on and off X to choose your ads. | **On**, says [UK competition authority study, 2020](https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf) | [**Open it**](https://x.com/settings)<br>Settings > Privacy and safety > Ads preferences<br>Switch: *Personalized ads* | [X Help Center](https://help.x.com/en/safety-and-security/privacy-controls-for-tailored-ads) |
 | **X linking you across devices**<br>X guesses which other devices and accounts are yours. | Company doesn’t say | [**Open it**](https://x.com/settings/account/personalization)<br>Settings > Privacy and safety > Personalization and data<br>Switch: *Personalize based on your inferred identity* | [X Help Center](https://help.x.com/en/about-personalization-across-your-devices) |
 | **X sharing your data with business partners**<br>X shares extra information about you with companies it works with. | Company doesn’t say | [**Open it**](https://x.com/settings/account/personalization)<br>Settings > Privacy and safety > Personalization and data<br>Switch: *Allow additional information sharing with business partners* | [X Help Center](https://help.x.com/en/safety-and-security/data-through-partnerships) |
 
@@ -137,7 +141,7 @@ It is one file: [`docs/index.html`](docs/index.html). Download it and open it in
 | What to turn off | How it starts | Where the switch is | Source |
 |---|---|---|---|
 | **Amazon ads based on you** †<br>Amazon uses your activity to choose ads for you, on Amazon and on other sites. | Company doesn’t say | [**Open it**](https://www.amazon.com/adprefs)<br>Advertising preferences > Do not show me interest-based ads<br>Switch: *Show me interest-based ads provided by Amazon* | [Technobezz, 2026](https://www.technobezz.com/how-to-turn-off-personalized-ads-amazon) |
-| **Alexa recordings helping to improve Alexa** †<br>Amazon uses some of your voice recordings to improve Alexa.<br>*Your requests still go to Amazon's cloud.* | Company doesn’t say | Alexa app > More > Alexa Privacy > Manage Your Alexa Data > Help improve Alexa<br>Switch: *Use of voice recordings* | [Proton, Oct 2026](https://proton.me/blog/amazon-ai-training) |
+| **Alexa recordings helping to improve Alexa** †<br>Amazon uses your voice recordings to improve Alexa.<br>*Your requests still go to Amazon's cloud.* | Company doesn’t say | Alexa app > More > Alexa Privacy > Manage Your Alexa Data > Help improve Alexa<br>Switch: *Use of voice recordings* | [Proton, Oct 2026](https://proton.me/blog/amazon-ai-training) |
 | **Ring and Echo sharing your internet with neighbors**<br>Your device can carry a little internet traffic for other people's devices nearby. Amazon sets a monthly limit.<br>*For: Devices that support Sidewalk.* | **On** | Ring app > menu > Control Center > Amazon Sidewalk. On Echo: Alexa app > More > Settings > Account Settings > Amazon Sidewalk | [Ring Support](https://ring.com/support/articles/nzhv0/Amazon-Sidewalk-for-Ring-devices)<br>[Boston.com, 2022](https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/) |
 | **Ring cameras joining neighborhood searches**<br>AI checks your outdoor camera's recordings for lost dogs, and for signs of wildfire. Ring asks you before it shares a video.<br>*For: US and UK, outdoor cameras.* | **On**, says [Popular Science, Feb 2026](https://www.popsci.com/diy/how-to-turn-off-ring-search-party/) | Ring app > menu > Control Center > Search Party | [Ring Support](https://ring.com/support/articles/pkhj7/search-party) |
 
@@ -301,7 +305,7 @@ It is one file: [`docs/index.html`](docs/index.html). Download it and open it in
 
 - We read the company's own help page for each switch, and we link to it. That worked for 68 of the 78. The other 10 are marked †.
 - We only write that a switch starts on if a source says so. For 34 of the 78, the company does not say.
-- We last checked the whole list on 25 December 2026. For some pages we read a saved copy that was a few weeks old.
+- We last checked the whole list on 25 December 2026. For some pages we read a saved copy that was up to two months old.
 - **Nobody has tested these steps in a real account yet.** Companies move their settings, and yours may look different.
 
 These are ordinary choices, not a list of wrongdoing. Some of these switches also power things you may like, such as suggested replies. Where we know that, we say so.

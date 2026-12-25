@@ -91,8 +91,8 @@
           "name": "Google saving your searches",
           "what": "Google keeps your activity in Search, Maps, Shopping, Flights, Hotels, Translate and News.",
           "label": "Search Services History",
-          "starts": "reported",
-          "note": "If your older Web & App Activity was off, this starts off too.",
+          "starts": "varies",
+          "note": "It copies your older Web & App Activity setting. If that was on, this is on.",
           "path": "Search Services History > Turn off",
           "link": "https://myactivity.google.com/search-services/settings",
           "basis": "company",
@@ -104,16 +104,12 @@
             {
               "name": "Google Search Help",
               "url": "https://support.google.com/websearch/answer/17025248?hl=en"
-            },
-            {
-              "name": "Tom's Guide, June 2026",
-              "url": "https://tomsguide.com/ai/google-just-changed-a-major-privacy-setting-heres-the-switch-i-turned-off-immediately"
             }
           ],
           "checked": "2026-12-25",
           "startsSource": {
-            "name": "Tom's Guide, June 2026",
-            "url": "https://tomsguide.com/ai/google-just-changed-a-major-privacy-setting-heres-the-switch-i-turned-off-immediately"
+            "name": "Google Search Help",
+            "url": "https://support.google.com/websearch/answer/17025248?hl=en"
           }
         },
         {
@@ -843,7 +839,7 @@
           "label": "Personalized ads",
           "starts": "reported",
           "path": "Settings > Privacy and safety > Ads preferences",
-          "link": "https://x.com/settings/account/personalization",
+          "link": "https://x.com/settings",
           "basis": "company",
           "sources": [
             {
@@ -926,7 +922,7 @@
           "id": "amazon-alexa",
           "kind": "ai",
           "name": "Alexa recordings helping to improve Alexa",
-          "what": "Amazon uses some of your voice recordings to improve Alexa.",
+          "what": "Amazon uses your voice recordings to improve Alexa.",
           "label": "Use of voice recordings",
           "starts": "unstated",
           "note": "Your requests still go to Amazon's cloud.",

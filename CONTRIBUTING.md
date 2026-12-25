@@ -28,7 +28,7 @@ Everything comes from one file: [`data/settings.json`](data/settings.json). The 
 | `name` | What the reader turns off, in plain words |
 | `what` | One or two sentences on what it does |
 | `label` | The words written next to the switch |
-| `starts` | `on` if the company says so, `reported` if another source says so, `varies` if it depends, `unstated` if nobody says |
+| `starts` | `on` if the company says so, `reported` if another source says so, `varies` if it depends on something, such as age or country, `unstated` if nobody says |
 | `startsSource` | Where the answer in `starts` comes from |
 | `who` | Which plans or countries it is for, if not everyone |
 | `note` | Anything else the reader needs before they decide |

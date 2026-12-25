@@ -148,8 +148,8 @@ function cover({ paper, card, ink, soft, line, on, off }) {
       `<rect x="${x}" y="${y - 14}" width="48" height="28" rx="14" fill="${isOn ? on : off}"/><circle cx="${isOn ? x + 34 : x + 14}" cy="${y}" r="10" fill="#fff"/>`;
     return `${i ? `<path d="M48 ${y - 26}H752" stroke="${line}"/>` : ''}<text x="48" y="${y + 6}" font-size="19" fill="${ink}">${item.name}</text>${pill(544, true)}${pill(684, false)}`;
   });
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372" role="img" aria-label="Five example settings, on before and off after" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
-<rect width="800" height="372" rx="16" fill="${paper}"/><rect x="24" y="24" width="752" height="324" rx="12" fill="${card}" stroke="${line}"/>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" role="img" aria-label="Five example settings, on before and off after" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="392" rx="16" fill="${paper}"/><rect x="24" y="24" width="752" height="344" rx="12" fill="${card}" stroke="${line}"/>
 <text x="568" y="68" font-size="17" font-weight="600" text-anchor="middle" fill="${soft}">Before</text><text x="708" y="68" font-size="17" font-weight="600" text-anchor="middle" fill="${soft}">After</text>
 ${rows.join('\n')}
 </svg>

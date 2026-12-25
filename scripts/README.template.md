@@ -10,7 +10,7 @@
 {{TOTAL}} switches in {{SERVICES}} apps and services. Free, with nothing to install.
 
 1. **Find your app** in [the list](#every-app).
-2. **Press "Open it"** and turn the switch off.
+2. **Press "Open it"**, or follow the steps, and turn the switch off.
 3. **Count your score.** How many were on? The [score page](#get-your-score) counts for you.
 
 ## Start with these {{FIRST_COUNT}}
@@ -23,7 +23,11 @@ Only have ten minutes? Do these ten.
 
 The score page asks you about each switch and gives you a result to share, like "12 of 20 were on".
 
-It is one file: [`docs/index.html`](docs/index.html). Download it and open it in your browser. Your answers stay on your device.
+It is one file: [`docs/index.html`](docs/index.html). Press the download button there, then open the file in your browser. Your answers stay on your device.
+
+<img alt="An example result picture: 16 of 24 switches for ads, tracking and AI training were on in my apps." src="docs/example-score.png" width="480">
+
+*An example result.*
 
 ## Every app
 
@@ -33,7 +37,7 @@ It is one file: [`docs/index.html`](docs/index.html). Download it and open it in
 
 - **On** means the company says the switch starts on.
 - **On, says…** means a news site, a study or a guide reported it. The link shows which one. Some are a few years old, so check yours.
-- **It depends** means the company asks you first, or it changes with your age or country.
+- **It depends** means the company asks you first, or it changes with your age, country or older settings.
 - **Company doesn’t say** means we found no clear answer. Look at yours.
 - **†** means we could not read the company's own help page. The steps come from the source shown.
 
@@ -51,7 +55,7 @@ It is one file: [`docs/index.html`](docs/index.html). Download it and open it in
 
 - We read the company's own help page for each switch, and we link to it. That worked for {{COMPANY}} of the {{TOTAL}}. The other {{NEWS}} are marked †.
 - We only write that a switch starts on if a source says so. For {{UNSTATED}} of the {{TOTAL}}, the company does not say.
-- We last checked the whole list on {{UPDATED}}. For some pages we read a saved copy that was a few weeks old.
+- We last checked the whole list on {{UPDATED}}. For some pages we read a saved copy that was up to two months old.
 - **Nobody has tested these steps in a real account yet.** Companies move their settings, and yours may look different.
 
 These are ordinary choices, not a list of wrongdoing. Some of these switches also power things you may like, such as suggested replies. Where we know that, we say so.
