@@ -105,13 +105,13 @@
               "url": "https://support.google.com/websearch/answer/17024959?hl=en"
             },
             {
-              "name": "Google Search Help",
+              "name": "Google Search Help, page 2",
               "url": "https://support.google.com/websearch/answer/17025248?hl=en"
             }
           ],
           "checked": "2026-12-26",
           "startsSource": {
-            "name": "Google Search Help",
+            "name": "Google Search Help, page 2",
             "url": "https://support.google.com/websearch/answer/17025248?hl=en"
           },
           "seenInAccount": "2026-12-26"
@@ -128,7 +128,7 @@
           "basis": "company",
           "sources": [
             {
-              "name": "Google Search Help",
+              "name": "Google Search Help, page 2",
               "url": "https://support.google.com/websearch/answer/17025248?hl=en"
             },
             {
@@ -341,11 +341,11 @@
           "basis": "company",
           "sources": [
             {
-              "name": "OpenAI Help Center",
+              "name": "OpenAI, data controls",
               "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
             },
             {
-              "name": "OpenAI Help Center",
+              "name": "OpenAI, how your data is used",
               "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
             },
             {

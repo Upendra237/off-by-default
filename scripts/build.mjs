@@ -1,7 +1,7 @@
-// Builds README.md, AI-LIST.md, docs/index.html and the cover pictures from data/settings.json.
+// Builds README.md, the pages in list/, AI-LIST.md and docs/index.html from data/settings.json.
 //   node scripts/build.mjs           write the files
 //   node scripts/build.mjs --check   fail if the data is wrong or a file is out of date
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const root = new URL('../', import.meta.url);
@@ -78,19 +78,18 @@ function row(item) {
 const table = (items) =>
   ['| What to turn off | How it starts | Where the switch is | Source |', '|---|---|---|---|', ...items.map(row)].join('\n');
 
-const sections = [];
-for (const service of data.services) {
-  const title = service.group ?? service.name;
-  let section = sections.find((s) => s.title === title);
-  if (!section) sections.push((section = { title, items: [], names: [] }));
-  section.items.push(...service.settings);
-  section.names.push(service.name);
-}
-const jump = data.services
-  .map((service) => ({ name: service.name, to: slug(service.group ?? service.name) }))
-  .sort((a, b) => a.name.localeCompare(b.name))
-  .map((s) => `[${s.name}](#${s.to})`)
-  .join(' · ');
+// One page for each kind of switch.
+const pages = {
+  ai: { file: 'ai-training.md', title: 'AI training', about: 'that stop apps from training AI on what you write, post and upload' },
+  ads: { file: 'ads.md', title: 'Ads', about: 'for ads chosen using your data, and a few ads you can hide' },
+  tracking: { file: 'tracking.md', title: 'Tracking', about: 'that limit what apps save and work out about you' },
+  public: { file: 'seen-by-others.md', title: 'Seen by others', about: 'for who can see your payments, workouts and photos' },
+};
+const kinds = Object.keys(pages);
+const services = [...data.services].sort((a, b) => a.name.localeCompare(b.name));
+const ofKind = (service, kind) => service.settings.filter((item) => item.kind === kind);
+const kindsOf = (service) => kinds.filter((kind) => ofKind(service, kind).length);
+const spot = (service, kind) => `${pages[kind].file}#${slug(service.name)}`;
 
 const first = all.filter((item) => item.startHere);
 const count = (test) => all.filter(test).length;
@@ -99,15 +98,10 @@ const values = {
   TOTAL: all.length,
   SERVICES: data.services.length,
   FIRST_COUNT: first.length,
-  FIRST: first
-    .map((item, i) => `${i + 1}. ${item.link ? `[**${item.name}**](${item.link})` : `**${item.name}**`}<br>${item.path}`)
+  KINDS: kinds
+    .map((kind) => `- [**${pages[kind].title}**](list/${pages[kind].file}): ${count((i) => i.kind === kind)} switches ${pages[kind].about}.`)
     .join('\n'),
-  JUMP: jump,
-  SECTIONS: sections.map((s) => `### ${s.title}\n\n${table(s.items)}\n\n<sub>[Back to the list of apps](#every-app)</sub>`).join('\n\n'),
-  NO_SWITCH: data.noSwitch.map((n) => `- **${n.name}.** ${n.text} (${n.sources.map(link).join(', ')})`).join('\n'),
-  ON: count((i) => i.starts === 'on'),
-  REPORTED: count((i) => i.starts === 'reported'),
-  VARIES: count((i) => i.starts === 'varies'),
+  APPS: services.map((service) => `[${service.name}](list/${spot(service, kindsOf(service)[0])})`).join(' · '),
   UNSTATED: count((i) => i.starts === 'unstated'),
   COMPANY: count((i) => i.basis === 'company'),
   NEWS: count((i) => i.basis === 'news'),
@@ -122,9 +116,39 @@ const fill = (text) =>
     return values[key];
   });
 
-const readme =
-  '<!-- Made by scripts/build.mjs. Edit data/settings.json or scripts/README.template.md, not this file. -->\n\n' +
-  fill(read('scripts/README.template.md'));
+const made = (from) => `<!-- Made by scripts/build.mjs. Edit ${from}, not this file. -->\n\n`;
+const readme = made('data/settings.json or scripts/README.template.md') + fill(read('scripts/README.template.md'));
+const howWeCheck = made('scripts/how-we-check.template.md') + fill(read('scripts/how-we-check.template.md'));
+
+const startHere = `${made('data/settings.json')}# Start with these ${first.length}
+
+[Back to the start](../README.md)
+
+Only have ten minutes? Do these ten.
+
+${first.map((item, i) => `${i + 1}. ${item.link ? `[**${item.name}**](${item.link})` : `**${item.name}**`}<br>${item.path}`).join('\n')}
+`;
+
+function kindPage(kind) {
+  const { title, about } = pages[kind];
+  const here = services.filter((service) => ofKind(service, kind).length);
+  const sections = here.map((service) => {
+    const others = kindsOf(service).filter((k) => k !== kind);
+    const also = others.length ? `More for this app: ${others.map((k) => `[${pages[k].title}](${spot(service, k)})`).join(' · ')}\n\n` : '';
+    return `## ${service.name}\n\n${also}${table(ofKind(service, kind))}`;
+  });
+  const none = data.noSwitch.map((n) => `- **${n.name}.** ${n.text} (${n.sources.map(link).join(', ')})`).join('\n');
+  return `${made('data/settings.json')}# ${title}
+
+[Back to the start](../README.md) · ${kinds.filter((k) => k !== kind).map((k) => `[${pages[k].title}](${pages[k].file})`).join(' · ')}
+
+${count((i) => i.kind === kind)} switches ${about}. Press **Open it**, or follow the steps. [What the words and marks mean](how-we-check.md#how-to-read-the-tables).
+
+${here.map((service) => `[${service.name}](#${slug(service.name)})`).join(' · ')}
+
+${sections.join('\n\n')}
+${kind === 'ai' ? `\n## No switch for these\n\n${none}\n` : ''}`;
+}
 
 // ---------- List for an AI ----------
 
@@ -140,15 +164,12 @@ const aiLine = (item) =>
     item.byHand && `  - Why by hand: ${item.byHand}`,
   ].filter(Boolean).join('\n');
 const aiPart = (test) =>
-  data.services
+  services
     .map((service) => ({ name: service.name, items: service.settings.filter(test) }))
     .filter((service) => service.items.length)
-    .sort((a, b) => a.name.localeCompare(b.name))
     .map((service) => `### ${service.name}\n\n${service.items.map(aiLine).join('\n')}`)
     .join('\n\n');
-const aiList = `<!-- Made by scripts/build.mjs. Edit data/settings.json, not this file. -->
-
-# Short list for an AI
+const aiList = `${made('data/settings.json')}# Short list for an AI
 
 This is the same list as the [README](README.md), written for an AI that works in your browser. The prompt to use with it is [in the README](README.md#let-an-ai-do-it-for-you).
 
@@ -179,35 +200,34 @@ const page = read('scripts/page.template.html')
   .replaceAll('{{TOTAL}}', all.length)
   .replaceAll('{{SERVICES}}', data.services.length);
 
-// ---------- Cover pictures ----------
-
-function cover({ paper, card, ink, soft, line, on, off }) {
-  const rows = ['google-gemini-training', 'chatgpt-training', 'linkedin-training', 'x-grok', 'google-ads'].map((id, i) => {
-    const item = all.find((s) => s.id === id);
-    const y = 118 + i * 52;
-    const pill = (x, isOn) =>
-      `<rect x="${x}" y="${y - 14}" width="48" height="28" rx="14" fill="${isOn ? on : off}"/><circle cx="${isOn ? x + 34 : x + 14}" cy="${y}" r="10" fill="#fff"/>`;
-    return `${i ? `<path d="M48 ${y - 26}H752" stroke="${line}"/>` : ''}<text x="48" y="${y + 6}" font-size="19" fill="${ink}">${item.name}</text>${pill(544, true)}${pill(684, false)}`;
-  });
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" role="img" aria-label="Five example settings, on before and off after" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
-<rect width="800" height="392" rx="16" fill="${paper}"/><rect x="24" y="24" width="752" height="344" rx="12" fill="${card}" stroke="${line}"/>
-<text x="568" y="68" font-size="17" font-weight="600" text-anchor="middle" fill="${soft}">Before</text><text x="708" y="68" font-size="17" font-weight="600" text-anchor="middle" fill="${soft}">After</text>
-${rows.join('\n')}
-</svg>
-`;
-}
-const light = { paper: '#eef1f4', card: '#ffffff', ink: '#14202b', soft: '#51606e', line: '#dbe1e7', on: '#c8420b', off: '#8b98a5' };
-const dark = { paper: '#0d1117', card: '#161d26', ink: '#e8edf2', soft: '#9aa8b5', line: '#2b3541', on: '#e8602c', off: '#5a6875' };
-
 // ---------- Write or check ----------
 
 const files = {
   'README.md': readme,
+  'list/start-here.md': startHere,
+  'list/how-we-check.md': howWeCheck,
+  ...Object.fromEntries(kinds.map((kind) => [`list/${pages[kind].file}`, kindPage(kind)])),
   'AI-LIST.md': aiList,
   'docs/index.html': page,
-  'docs/cover-light.svg': cover(light),
-  'docs/cover-dark.svg': cover(dark),
 };
+
+// Every link inside the repo must land on a file and a heading that exist.
+const headings = (text) => new Set([...text.matchAll(/^#{1,6} (.+)$/gm)].map((m) => slug(m[1])));
+for (const [path, text] of Object.entries(files)) {
+  if (!path.endsWith('.md')) continue;
+  for (const [, to] of text.matchAll(/\]\((?!https:|\.\.\/\.\.\/issues)([^)]+)\)|src="([^"]+)"/g).map((m) => [0, m[1] ?? m[2]])) {
+    const [name, anchor] = to.split('#');
+    const target = name ? new URL(name, new URL(path, root)) : new URL(path, root);
+    const key = decodeURIComponent(target.href.slice(root.href.length));
+    if (!(key in files) && !existsSync(target)) problems.push(`${path}: broken link ${to}`);
+    else if (anchor && !headings(files[key] ?? read(key)).has(anchor)) problems.push(`${path}: no heading for ${to}`);
+  }
+}
+if (problems.length) {
+  console.error(problems.join('\n'));
+  process.exit(1);
+}
+
 const checking = process.argv.includes('--check');
 let stale = 0;
 for (const [path, text] of Object.entries(files)) {
@@ -217,7 +237,10 @@ for (const [path, text] of Object.entries(files)) {
       console.error(`${fileURLToPath(url)} is out of date. Run: node scripts/build.mjs`);
       stale += 1;
     }
-  } else writeFileSync(url, text);
+  } else {
+    mkdirSync(new URL('./', url), { recursive: true });
+    writeFileSync(url, text);
+  }
 }
 if (stale) process.exit(1);
 console.log(`${checking ? 'Checked' : 'Built'} ${all.length} settings in ${data.services.length} services.`);

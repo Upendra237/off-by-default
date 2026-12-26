@@ -14,7 +14,7 @@ Please don't post screenshots that show your name, email or other private detail
 
 ## Change the list yourself
 
-Everything comes from one file: [`data/settings.json`](data/settings.json). The README, the AI list and the score page are made from it, so don't edit those by hand.
+Everything comes from one file: [`data/settings.json`](data/settings.json). The README, the pages in `list/`, the AI list and the score page are made from it, so don't edit those by hand.
 
 1. Edit `data/settings.json`.
 2. Run `node scripts/build.mjs`. It needs Node.js 18 or newer and nothing else.
