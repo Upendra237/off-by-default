@@ -1,4 +1,4 @@
-// Builds README.md, docs/index.html and the cover pictures from data/settings.json.
+// Builds README.md, AI-LIST.md, docs/index.html and the cover pictures from data/settings.json.
 //   node scripts/build.mjs           write the files
 //   node scripts/build.mjs --check   fail if the data is wrong or a file is out of date
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -22,6 +22,7 @@ for (const service of data.services) {
     const wrong = (text) => problems.push(`${item.id}: ${text}`);
     if (seen.has(item.id)) wrong('id used twice');
     seen.add(item.id);
+    if (!item.link && !item.byHand && !item.path) wrong('needs a link, a path or byHand');
     for (const field of ['name', 'what', 'label', 'path', 'checked']) {
       if (!item[field]) wrong(`"${field}" is missing`);
     }
@@ -66,7 +67,7 @@ function whereText(item) {
 }
 
 function row(item) {
-  const mark = item.basis === 'news' ? ' †' : '';
+  const mark = (item.basis === 'news' ? ' †' : '') + (item.seenInAccount ? ' ✓' : '');
   const who = item.who ? `<br>*For: ${item.who}.*` : '';
   // The "how it starts" column already links its own source.
   const sources = item.starts === 'reported' ? item.sources.filter((s) => s.url !== item.startsSource.url) : item.sources;
@@ -111,6 +112,9 @@ const values = {
   COMPANY: count((i) => i.basis === 'company'),
   NEWS: count((i) => i.basis === 'news'),
   UPDATED: longDate(data.updated),
+  PROMPT: read('scripts/prompt.txt').trim(),
+  BY_AI: count((i) => !i.byHand),
+  SEEN: count((i) => i.seenInAccount),
 };
 const fill = (text) =>
   text.replace(/\{\{(\w+)\}\}/g, (_, key) => {
@@ -121,6 +125,43 @@ const fill = (text) =>
 const readme =
   '<!-- Made by scripts/build.mjs. Edit data/settings.json or scripts/README.template.md, not this file. -->\n\n' +
   fill(read('scripts/README.template.md'));
+
+// ---------- List for an AI ----------
+
+const aiLine = (item) =>
+  [
+    `- **${item.name}**`,
+    `  - Switch: "${item.label}"`,
+    `  - Steps: ${item.path}`,
+    item.link && `  - Link: ${item.link}`,
+    `  - What it does: ${item.what}`,
+    item.note && `  - Note: ${item.note}`,
+    item.who && `  - For: ${item.who}`,
+    item.byHand && `  - Why by hand: ${item.byHand}`,
+  ].filter(Boolean).join('\n');
+const aiPart = (test) =>
+  data.services
+    .map((service) => ({ name: service.name, items: service.settings.filter(test) }))
+    .filter((service) => service.items.length)
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((service) => `### ${service.name}\n\n${service.items.map(aiLine).join('\n')}`)
+    .join('\n\n');
+const aiList = `<!-- Made by scripts/build.mjs. Edit data/settings.json, not this file. -->
+
+# Short list for an AI
+
+This is the same list as the [README](README.md), written for an AI that works in your browser. The prompt to use with it is [in the README](README.md#let-an-ai-do-it-for-you).
+
+Last checked on ${values.UPDATED}. Menus move, so a page may look different.
+
+## Do these in the browser
+
+${aiPart((item) => !item.byHand)}
+
+## Do these by hand
+
+${aiPart((item) => item.byHand)}
+`;
 
 // ---------- Score page ----------
 
@@ -162,6 +203,7 @@ const dark = { paper: '#0d1117', card: '#161d26', ink: '#e8edf2', soft: '#9aa8b5
 
 const files = {
   'README.md': readme,
+  'AI-LIST.md': aiList,
   'docs/index.html': page,
   'docs/cover-light.svg': cover(light),
   'docs/cover-dark.svg': cover(dark),

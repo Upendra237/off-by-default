@@ -14,7 +14,7 @@ Please don't post screenshots that show your name, email or other private detail
 
 ## Change the list yourself
 
-Everything comes from one file: [`data/settings.json`](data/settings.json). The README and the score page are made from it, so don't edit those by hand.
+Everything comes from one file: [`data/settings.json`](data/settings.json). The README, the AI list and the score page are made from it, so don't edit those by hand.
 
 1. Edit `data/settings.json`.
 2. Run `node scripts/build.mjs`. It needs Node.js 18 or newer and nothing else.
@@ -34,6 +34,8 @@ Everything comes from one file: [`data/settings.json`](data/settings.json). The 
 | `note` | Anything else the reader needs before they decide |
 | `path` | The steps to reach it |
 | `link` | A direct link to the setting, or empty |
+| `byHand` | Why an AI in the browser should leave it to the person, if it should |
+| `seenInAccount` | The day someone opened the link in a real account and saw the switch there, if anyone has. Never write whether it was on or off for them |
 | `basis` | `company` if you read the company's own page, `news` if you didn't |
 | `sources` | The pages you read |
 | `checked` | The day you checked, as `YYYY-MM-DD` |

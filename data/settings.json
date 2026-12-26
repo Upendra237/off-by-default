@@ -28,12 +28,13 @@
               "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "Gemini Apps Help",
             "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop"
           },
-          "startHere": true
+          "startHere": true,
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-gemini-history",
@@ -52,11 +53,12 @@
               "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "Gemini Apps Help",
             "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop"
-          }
+          },
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-search-training",
@@ -83,7 +85,8 @@
               "url": "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26",
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-search-history",
@@ -106,20 +109,21 @@
               "url": "https://support.google.com/websearch/answer/17025248?hl=en"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "Google Search Help",
             "url": "https://support.google.com/websearch/answer/17025248?hl=en"
-          }
+          },
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-search-personal",
           "kind": "tracking",
           "name": "Google shaping results around you",
           "what": "Google uses what it has saved about you to change the results you see.",
-          "label": "Search Services Personalization",
+          "label": "Personalized experiences",
           "starts": "reported",
-          "path": "Data & privacy > Personalization settings",
+          "path": "Search Services Personalization > Personalized experiences > Turn off",
           "link": "https://google.com/search-personalization",
           "basis": "company",
           "sources": [
@@ -132,11 +136,12 @@
               "url": "https://proton.me/blog/google-privacy-settings"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "Proton, Aug 2026",
             "url": "https://proton.me/blog/google-privacy-settings"
-          }
+          },
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-waa",
@@ -154,7 +159,8 @@
               "url": "https://support.google.com/accounts/answer/54068?hl=en"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26",
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-youtube-history",
@@ -172,7 +178,8 @@
               "url": "https://support.google.com/youtube/answer/95725"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26",
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-ads",
@@ -194,12 +201,13 @@
               "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "UK competition authority study, 2020",
             "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
           },
-          "startHere": true
+          "startHere": true,
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-gmail-smart",
@@ -210,7 +218,7 @@
           "starts": "unstated",
           "note": "Google says it starts off in the EEA, Japan, Switzerland and the UK. For other places, reports disagree: Google calls it opt-in, and some users found it already on. Google says it does not train Gemini on your private mail.",
           "path": "Gmail > gear icon > See all settings > General > Smart features",
-          "link": "https://mail.google.com/",
+          "link": "https://mail.google.com/mail/#settings/general",
           "basis": "company",
           "sources": [
             {
@@ -226,19 +234,20 @@
               "url": "https://www.fastcompany.com/91647258/turn-off-ai-training-google-microsoft-adobe-x-meta"
             }
           ],
-          "checked": "2026-12-25",
-          "startHere": true
+          "checked": "2026-12-26",
+          "startHere": true,
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "google-workspace-smart",
           "kind": "tracking",
           "name": "Google sharing your mail and files between its apps",
           "what": "Google uses what is in Gmail, Drive and Calendar to personalize its other apps, like Maps and Wallet.",
-          "label": "Google Workspace smart features",
+          "label": "Manage Workspace smart feature settings",
           "starts": "unstated",
           "note": "Google says it starts off if you live in the EEA, Japan, Switzerland or the UK.",
           "path": "Gmail > gear icon > See all settings > General > Manage Workspace smart feature settings",
-          "link": "https://mail.google.com/",
+          "link": "https://mail.google.com/mail/#settings/general",
           "basis": "company",
           "sources": [
             {
@@ -246,7 +255,8 @@
               "url": "https://support.google.com/mail/answer/15604322"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26",
+          "seenInAccount": "2026-12-26"
         }
       ]
     },
@@ -261,9 +271,9 @@
           "what": "Other companies tell Meta what you did with them. Meta uses that to choose your ads, your feed and AI answers.",
           "label": "Activity from other businesses",
           "starts": "unstated",
-          "note": "Turning it off changes what Meta does with the data. It does not stop other companies from sending it. Some accounts still show the old name, Activity information from ad partners.",
-          "path": "Accounts Center > Activity from other businesses",
-          "link": "https://accountscenter.facebook.com/",
+          "note": "Turning it off changes what Meta does with the data. It does not stop other companies from sending it. Meta Account used to be called Accounts Center, and some accounts may still show the old names.",
+          "path": "Meta Account > Ad preferences > Manage info > Activity from other businesses",
+          "link": "https://accountscenter.facebook.com/ads/",
           "basis": "company",
           "sources": [
             {
@@ -275,21 +285,26 @@
               "url": "https://www.engadget.com/2240136/how-to-limit-instragram-from-using-data-for-ai-ads/"
             }
           ],
-          "checked": "2026-12-25",
-          "startHere": true
+          "checked": "2026-12-26",
+          "startHere": true,
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "meta-ads-outside",
           "kind": "ads",
           "name": "Meta ads following you to other apps",
           "what": "Meta uses your activity to show you ads outside Facebook and Instagram.",
-          "label": "Ads shown outside of Meta",
+          "label": "Ads in other apps",
           "starts": "reported",
-          "note": "In some regions it is called Ads from ad partners.",
-          "path": "Accounts Center > Ad preferences > Manage info > Ads shown outside of Meta",
-          "link": "https://accountscenter.facebook.com/",
-          "basis": "news",
+          "note": "The same place has a second switch, Ads about Meta. In some regions the section is called Ads from ad partners.",
+          "path": "Meta Account > Ad preferences > Manage info > Ads shown outside of Meta > Ads in other apps",
+          "link": "https://accountscenter.facebook.com/ads/",
+          "basis": "company",
           "sources": [
+            {
+              "name": "Meta settings page",
+              "url": "https://accountscenter.facebook.com/ads/"
+            },
             {
               "name": "EFF, Jan 2025",
               "url": "https://www.eff.org/deeplinks/2025/01/mad-meta-dont-let-them-collect-and-monetize-your-personal-data"
@@ -299,11 +314,12 @@
               "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "UK competition authority study, 2020",
             "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
-          }
+          },
+          "seenInAccount": "2026-12-26"
         }
       ]
     },
@@ -321,9 +337,13 @@
           "note": "Business, Enterprise and Edu accounts are not used by default.",
           "who": "Free, Plus and Pro",
           "path": "Settings > Data controls > Improve the model for everyone",
-          "link": "https://chatgpt.com/privacy-center",
+          "link": "https://chatgpt.com/settings/data-controls",
           "basis": "company",
           "sources": [
+            {
+              "name": "OpenAI Help Center",
+              "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
+            },
             {
               "name": "OpenAI Help Center",
               "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
@@ -333,12 +353,13 @@
               "url": "https://techradar.com/computing/artificial-intelligence/your-chatgpt-data-automatically-trains-its-ai-models-unless-you-turn-off-this-setting"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "TechRadar",
             "url": "https://techradar.com/computing/artificial-intelligence/your-chatgpt-data-automatically-trains-its-ai-models-unless-you-turn-off-this-setting"
           },
-          "startHere": true
+          "startHere": true,
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "chatgpt-ads",
@@ -347,6 +368,7 @@
           "what": "ChatGPT can use your activity to choose the ads it shows you.",
           "label": "Personalize ads",
           "starts": "unstated",
+          "note": "If your account has no ads, the page opens without this switch.",
           "who": "Free and Go, in countries where ChatGPT shows ads",
           "path": "Settings > Ad controls",
           "link": "https://chatgpt.com/#settings/Advertising",
@@ -408,7 +430,7 @@
           "kind": "ads",
           "name": "Microsoft ads based on you",
           "what": "Microsoft uses your activity to choose ads across its sites and apps.",
-          "label": "See ads that interest you",
+          "label": "See ads and offers that interest you",
           "starts": "reported",
           "path": "Microsoft account > Privacy > Personalized ad settings",
           "link": "https://account.microsoft.com/privacy/ad-settings/",
@@ -423,7 +445,7 @@
               "url": "https://www.elevenforum.com/t/enable-or-disable-personalized-ads-and-offers-for-microsoft-account.38552/latest"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "ElevenForum guide",
             "url": "https://www.elevenforum.com/t/enable-or-disable-personalized-ads-and-offers-for-microsoft-account.38552/latest"
@@ -450,7 +472,7 @@
               "url": "https://www.elevenforum.com/t/enable-or-disable-personalized-ads-and-offers-for-microsoft-account.38552/latest"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "ElevenForum guide",
             "url": "https://www.elevenforum.com/t/enable-or-disable-personalized-ads-and-offers-for-microsoft-account.38552/latest"
@@ -532,7 +554,8 @@
               "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-word-and-excel-ai-data-scraping-slyly-switched-to-opt-in-by-default-the-opt-out-toggle-is-not-that-easy-to-find"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-25",
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "microsoft-windows-ad-id",
@@ -559,7 +582,8 @@
           "startsSource": {
             "name": "Microsoft Learn",
             "url": "https://learn.microsoft.com/en-us/windows/privacy/windows-privacy-compliance-guide"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "microsoft-windows-offers",
@@ -586,7 +610,8 @@
           "startsSource": {
             "name": "Microsoft Learn",
             "url": "https://learn.microsoft.com/en-us/windows/privacy/windows-privacy-compliance-guide"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "microsoft-windows-suggested",
@@ -612,7 +637,8 @@
           "startsSource": {
             "name": "Boston.com, 2022",
             "url": "https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "microsoft-windows-launches",
@@ -638,7 +664,8 @@
           "startsSource": {
             "name": "Boston.com, 2022",
             "url": "https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "microsoft-windows-start",
@@ -656,7 +683,8 @@
               "url": "https://www.pcworld.com/article/2545435/windows-pcs-are-full-of-ads-these-9-settings-turn-off-the-worst-ones.html"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-25",
+          "byHand": "It is in a phone or desktop app."
         }
       ]
     },
@@ -935,7 +963,8 @@
               "url": "https://proton.me/blog/amazon-ai-training"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-25",
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "amazon-sidewalk",
@@ -962,7 +991,8 @@
           "startsSource": {
             "name": "Ring Support",
             "url": "https://ring.com/support/articles/nzhv0/Amazon-Sidewalk-for-Ring-devices"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "amazon-search-party",
@@ -989,7 +1019,8 @@
           "startsSource": {
             "name": "Popular Science, Feb 2026",
             "url": "https://www.popsci.com/diy/how-to-turn-off-ring-search-party/"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         }
       ]
     },
@@ -1022,7 +1053,8 @@
           "startsSource": {
             "name": "9to5Mac, 2021",
             "url": "https://9to5mac.com/2021/09/02/apple-personalized-ads-targeting-ios-15/"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "apple-visual-search",
@@ -1048,7 +1080,8 @@
           "startsSource": {
             "name": "9to5Mac, Dec 2024",
             "url": "https://9to5mac.com/2024/12/30/enhanced-visual-search-shares-your-photos-with-apple-by-default-to-identify-landmarks/"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         }
       ]
     },
@@ -1063,7 +1096,7 @@
           "what": "TikTok uses what you do outside TikTok to choose your ads.",
           "label": "Targeted ads",
           "starts": "unstated",
-          "note": "In some regions it is called Using Off-TikTok activity for ad targeting.",
+          "note": "On the web it is Settings > Ads > Using Off-TikTok activity for ad targeting.",
           "path": "Profile > menu > Settings and privacy > Ads > Targeted ads",
           "link": "",
           "basis": "company",
@@ -1105,7 +1138,8 @@
           "startsSource": {
             "name": "UK competition authority study, 2020",
             "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "snapchat-activity",
@@ -1131,7 +1165,8 @@
           "startsSource": {
             "name": "UK competition authority study, 2020",
             "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "snapchat-networks",
@@ -1157,7 +1192,8 @@
           "startsSource": {
             "name": "UK competition authority study, 2020",
             "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         }
       ]
     },
@@ -1174,7 +1210,7 @@
           "starts": "reported",
           "note": "Always off for people under 18. Press Save after you change it.",
           "path": "Settings > Privacy and data",
-          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "link": "https://www.pinterest.com/settings/privacy/",
           "basis": "company",
           "sources": [
             {
@@ -1186,11 +1222,12 @@
               "url": "https://redact.dev/blog/pinterest-ai-opt-out-guide"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "Redact, Sept 2026",
             "url": "https://redact.dev/blog/pinterest-ai-opt-out-guide"
-          }
+          },
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "pinterest-partner",
@@ -1200,7 +1237,7 @@
           "label": "Use of partner info",
           "starts": "reported",
           "path": "Settings > Privacy and data",
-          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "link": "https://www.pinterest.com/settings/privacy/",
           "basis": "company",
           "sources": [
             {
@@ -1212,11 +1249,12 @@
               "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "UK competition authority study, 2020",
             "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
-          }
+          },
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "pinterest-visits",
@@ -1226,7 +1264,7 @@
           "label": "Use info from sites you visit",
           "starts": "unstated",
           "path": "Settings > Privacy and data",
-          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "link": "https://www.pinterest.com/settings/privacy/",
           "basis": "company",
           "sources": [
             {
@@ -1234,7 +1272,8 @@
               "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26",
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "pinterest-off",
@@ -1245,7 +1284,7 @@
           "starts": "unstated",
           "note": "Always off in the EU.",
           "path": "Settings > Privacy and data",
-          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "link": "https://www.pinterest.com/settings/privacy/",
           "basis": "company",
           "sources": [
             {
@@ -1253,18 +1292,19 @@
               "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26",
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "pinterest-reporting",
           "kind": "ads",
           "name": "Pinterest telling advertisers what you did",
           "what": "Pinterest shares information about you with advertisers, so they can see how their ads did.",
-          "label": "Activity for ads reporting",
+          "label": "Activity for ad reporting",
           "starts": "unstated",
           "note": "Always off in the EU.",
           "path": "Settings > Privacy and data",
-          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "link": "https://www.pinterest.com/settings/privacy/",
           "basis": "company",
           "sources": [
             {
@@ -1272,7 +1312,8 @@
               "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26",
+          "seenInAccount": "2026-12-26"
         },
         {
           "id": "pinterest-sharing",
@@ -1283,7 +1324,7 @@
           "starts": "unstated",
           "note": "Does not apply in the EU.",
           "path": "Settings > Privacy and data",
-          "link": "https://www.pinterest.com/settings/privacy-data/",
+          "link": "https://www.pinterest.com/settings/privacy/",
           "basis": "company",
           "sources": [
             {
@@ -1291,7 +1332,8 @@
               "url": "https://help.pinterest.com/en/article/your-privacy-and-data-settings"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26",
+          "seenInAccount": "2026-12-26"
         }
       ]
     },
@@ -1520,7 +1562,8 @@
             "name": "TechRadar, Oct 2024",
             "url": "https://www.techradar.com/computing/cyber-security/paypal-is-set-to-share-your-data-with-third-party-merchants-unless-you-do-this"
           },
-          "startHere": true
+          "startHere": true,
+          "byHand": "It is a money app."
         },
         {
           "id": "paypal-marketing",
@@ -1538,7 +1581,8 @@
               "url": "https://www.paypal.com/us/cshelp/article/how-do-i-manage-my-personal-data-and-privacy-settings-on-my-paypal-account-help337"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-25",
+          "byHand": "It is a money app."
         },
         {
           "id": "paypal-venmo",
@@ -1566,7 +1610,8 @@
           "startsSource": {
             "name": "9to5Mac, May 2026",
             "url": "https://9to5mac.com/2026/05/11/venmo-privacy-finally-being-fixed-eight-years-after-alarming-fails"
-          }
+          },
+          "byHand": "It is a money app."
         }
       ]
     },
@@ -1679,11 +1724,12 @@
               "url": "https://docs.github.com/copilot/how-tos/manage-your-account/managing-copilot-policies-as-an-individual-subscriber"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-26",
           "startsSource": {
             "name": "GitHub blog, Mar 2026",
             "url": "https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/"
-          }
+          },
+          "seenInAccount": "2026-12-26"
         }
       ]
     },
@@ -1798,7 +1844,8 @@
           "startsSource": {
             "name": "Figma Help Center",
             "url": "https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization"
-          }
+          },
+          "byHand": "It changes the setting for your whole team."
         }
       ]
     },
@@ -1864,7 +1911,8 @@
           "startsSource": {
             "name": "Atlassian Support",
             "url": "https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings/"
-          }
+          },
+          "byHand": "It changes the setting for your whole team."
         }
       ]
     },
@@ -1980,7 +2028,8 @@
           "startsSource": {
             "name": "Mozilla Support",
             "url": "https://support.mozilla.org/en-US/kb/sponsor-privacy"
-          }
+          },
+          "byHand": "It is in a phone or desktop app."
         },
         {
           "id": "firefox-telemetry",
@@ -1998,7 +2047,8 @@
               "url": "https://support.mozilla.org/en-US/kb/technical-and-interaction-data"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-25",
+          "byHand": "It is in a phone or desktop app."
         }
       ]
     },
@@ -2011,10 +2061,10 @@
           "kind": "ai",
           "name": "eBay's AI learning from your data",
           "what": "eBay uses personal data to develop and train AI.",
-          "label": "Use personal data for AI development and training",
+          "label": "Use personal data for training of generative AI models",
           "starts": "unstated",
-          "note": "eBay's page names people in the EEA, the UK and Switzerland. It shows the switch at Yes before you sign in.",
-          "path": "Account settings > AI development and training preferences",
+          "note": "eBay's page names people in the EEA, the UK and Switzerland. It shows the switch at On before you sign in.",
+          "path": "My eBay > Account > Opt-out from training of generative AI models",
           "link": "https://accountsettings.ebay.com/ai-preferences",
           "basis": "company",
           "sources": [
@@ -2023,7 +2073,7 @@
               "url": "https://accountsettings.ebay.com/ai-preferences"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         }
       ]
     }

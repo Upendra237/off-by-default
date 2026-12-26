@@ -13,11 +13,29 @@
 2. **Press "Open it"**, or follow the steps, and turn the switch off.
 3. **Count your score.** How many were on? The [score page](#get-your-score) counts for you.
 
+Don't want to do it by hand? [Let an AI do it for you](#let-an-ai-do-it-for-you).
+
 ## Start with these {{FIRST_COUNT}}
 
 Only have ten minutes? Do these ten.
 
 {{FIRST}}
+
+## Let an AI do it for you
+
+Some AI apps can click for you in your own browser, such as [Claude in Chrome](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome) and [Gemini in Chrome](https://support.google.com/chrome/answer/16821166?hl=en). Both need a paid plan, and Gemini's works only in some countries.
+
+1. Sign in to your apps in that browser.
+2. Copy this prompt and write your apps on the "My apps" line.
+3. Read the table it shows you, then say which switches to turn off.
+
+```text
+{{PROMPT}}
+```
+
+The AI reads [AI-LIST.md](AI-LIST.md), a short version of the list on this page. {{BY_AI}} of the {{TOTAL}} switches can be done this way. The others are in phone or desktop apps, in money apps, or shared with your team, so do those by hand.
+
+**Before you start:** an AI in your browser can reach every site you are signed in to, and it can make mistakes. Close your bank and other private tabs first, and watch while it works.
 
 ## Get your score
 
@@ -39,6 +57,7 @@ It is one file: [`docs/index.html`](docs/index.html). Press the download button 
 - **On, says…** means a news site, a study or a guide reported it. The link shows which one. Some are a few years old, so check yours.
 - **It depends** means the company asks you first, or it changes with your age, country or older settings.
 - **Company doesn’t say** means we found no clear answer. Look at yours.
+- **✓** means we opened it in a real account and saw the switch.
 - **†** means we could not read the company's own help page. The steps come from the source shown.
 
 {{SECTIONS}}
@@ -56,7 +75,7 @@ It is one file: [`docs/index.html`](docs/index.html). Press the download button 
 - We read the company's own help page for each switch, and we link to it. That worked for {{COMPANY}} of the {{TOTAL}}. The other {{NEWS}} are marked †.
 - We only write that a switch starts on if a source says so. For {{UNSTATED}} of the {{TOTAL}}, the company does not say.
 - We last checked the whole list on {{UPDATED}}. For some pages we read a saved copy that was up to two months old.
-- **Nobody has tested these steps in a real account yet.** Companies move their settings, and yours may look different.
+- **For {{SEEN}} of the {{TOTAL}}, we opened the link in a real account on 26 December 2026 and saw the switch there.** They are marked ✓. We have not seen the others in an account yet. Companies move their settings, and yours may look different.
 
 These are ordinary choices, not a list of wrongdoing. Some of these switches also power things you may like, such as suggested replies. Where we know that, we say so.
 
