@@ -107,6 +107,7 @@ const values = {
   NEWS: count((i) => i.basis === 'news'),
   UPDATED: longDate(data.updated),
   PROMPT: read('scripts/prompt.txt').trim(),
+  AGAIN: count((i) => i.checked === '2026-12-30'),
   BY_AI: count((i) => !i.byHand),
   SEEN: count((i) => i.seenInAccount),
 };

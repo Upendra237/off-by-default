@@ -6,7 +6,8 @@
 
 - We read the company's own help page for each switch, and we link to it. That worked for 69 of the 78. The other 9 are marked †.
 - We only write that a switch starts on if a source says so. For 34 of the 78, the company does not say.
-- We last checked the whole list on 25 December 2026. For some pages we read a saved copy that was up to two months old.
+- We last checked the whole list on 25 December 2026. For some pages we read a saved copy that was up to three months old.
+- On 30 December 2026 we read the sources for 19 of them again. The switches had not moved.
 - For 20 of the 78, we opened the link in a real account on 26 December 2026 and saw the switch there. They are marked ✓. We have not seen the others in an account yet.
 
 Companies move their settings, and yours may look different.

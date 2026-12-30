@@ -39,7 +39,7 @@ Last checked on 25 December 2026. Menus move, so a page may look different.
   - Steps: Settings > Privacy controls
   - Link: https://www.canva.com/settings/privacy-preferences
   - What it does: Canva uses your designs to improve its AI features.
-  - Note: Business, Enterprise and Education accounts can't change it, and Canva says it does not use Business and Enterprise content.
+  - Note: Business, Enterprise and Education accounts can't change it, and Canva says it does not use their content.
 
 ### ChatGPT
 
@@ -115,7 +115,7 @@ Last checked on 25 December 2026. Menus move, so a page may look different.
   - Steps: Profile picture > Copilot settings > Disabled
   - Link: https://github.com/settings/copilot
   - What it does: GitHub uses what you type into Copilot, and the code around it, to train AI.
-  - Note: Since 24 April 2026. Business and Enterprise accounts are not included.
+  - Note: Since 24 April 2026. Business and Enterprise accounts are not included, and neither are students and teachers who get Copilot Pro through GitHub Education.
   - For: Copilot Free, Pro, Pro+ and Max
 
 ### Google, Gmail and YouTube
@@ -384,6 +384,7 @@ Last checked on 25 December 2026. Menus move, so a page may look different.
   - Steps: Settings > Privacy and safety > Data sharing and personalization > Grok & Third-party Collaborators
   - Link: https://x.com/settings/grok_settings
   - What it does: X uses your public posts, and what you say to Grok, to train its AI.
+  - Note: X says a thumbs up or down on an answer may still be used after you turn this off.
 - **Grok using your X data to know you**
   - Switch: "Allow X to personalize your experience with Grok"
   - Steps: Settings > Privacy and safety > Data sharing and personalization > Grok & Third-party Collaborators
@@ -425,6 +426,7 @@ Last checked on 25 December 2026. Menus move, so a page may look different.
   - Switch: "Search Party"
   - Steps: Ring app > menu > Control Center > Search Party
   - What it does: AI checks your outdoor camera's recordings for lost dogs, and for signs of wildfire. Ring asks you before it shares a video.
+  - Note: It has two parts, lost pets and wildfires. Turn off each one you don't want.
   - For: US and UK, outdoor cameras
   - Why by hand: It is in a phone or desktop app.
 

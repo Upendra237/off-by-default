@@ -20,7 +20,7 @@ More for this app: [Ads](ads.md#amazon-alexa-and-ring) · [Tracking](tracking.md
 
 | What to turn off | How it starts | Where the switch is | Source |
 |---|---|---|---|
-| **Canva's AI learning from your designs**<br>Canva uses your designs to improve its AI features.<br>*Business, Enterprise and Education accounts can't change it, and Canva says it does not use Business and Enterprise content.* | Company doesn’t say | [**Open it**](https://www.canva.com/settings/privacy-preferences)<br>Settings > Privacy controls<br>Switch: *AI-powered features can learn and improve with your content* | [Canva Trust Center](https://www.canva.com/trust/privacy/)<br>[Redact, Dec 2026](https://redact.dev/blog/canva-ai-training-opt-out) |
+| **Canva's AI learning from your designs**<br>Canva uses your designs to improve its AI features.<br>*Business, Enterprise and Education accounts can't change it, and Canva says it does not use their content.* | Company doesn’t say | [**Open it**](https://www.canva.com/settings/privacy-preferences)<br>Settings > Privacy controls<br>Switch: *AI-powered features can learn and improve with your content* | [Canva Trust Center](https://www.canva.com/trust/privacy/)<br>[Redact, Dec 2026](https://redact.dev/blog/canva-ai-training-opt-out) |
 
 ## ChatGPT
 
@@ -52,7 +52,7 @@ More for this app: [Ads](ads.md#chatgpt)
 
 | What to turn off | How it starts | Where the switch is | Source |
 |---|---|---|---|
-| **GitHub Copilot learning from your code** ✓<br>GitHub uses what you type into Copilot, and the code around it, to train AI.<br>*For: Copilot Free, Pro, Pro+ and Max.*<br>*Since 24 April 2026. Business and Enterprise accounts are not included.* | **On** | [**Open it**](https://github.com/settings/copilot)<br>Profile picture > Copilot settings > Disabled<br>Switch: *Allow GitHub to use my data for AI model training* | [GitHub blog, Mar 2026](https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/)<br>[GitHub Docs](https://docs.github.com/copilot/how-tos/manage-your-account/managing-copilot-policies-as-an-individual-subscriber) |
+| **GitHub Copilot learning from your code** ✓<br>GitHub uses what you type into Copilot, and the code around it, to train AI.<br>*For: Copilot Free, Pro, Pro+ and Max.*<br>*Since 24 April 2026. Business and Enterprise accounts are not included, and neither are students and teachers who get Copilot Pro through GitHub Education.* | **On** | [**Open it**](https://github.com/settings/copilot)<br>Profile picture > Copilot settings > Disabled<br>Switch: *Allow GitHub to use my data for AI model training* | [GitHub blog, Mar 2026](https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/)<br>[GitHub Docs](https://docs.github.com/copilot/how-tos/manage-your-account/managing-copilot-policies-as-an-individual-subscriber) |
 
 ## Google, Gmail and YouTube
 
@@ -137,10 +137,11 @@ More for this app: [Ads](ads.md#x-twitter) · [Tracking](tracking.md#x-twitter)
 
 | What to turn off | How it starts | Where the switch is | Source |
 |---|---|---|---|
-| **Grok learning from your posts**<br>X uses your public posts, and what you say to Grok, to train its AI. | **On**, says [TechCrunch, 2024](https://techcrunch.com/2024/07/26/heres-how-to-disable-x-twitter-from-using-your-data-to-train-its-grok-ai/) | [**Open it**](https://x.com/settings/grok_settings)<br>Settings > Privacy and safety > Data sharing and personalization > Grok & Third-party Collaborators<br>Switch: *Allow your public data as well as your interactions, inputs, and results with Grok and xAI to be used for training* | [X Help Center](https://help.x.com/en/using-x/about-grok) |
+| **Grok learning from your posts**<br>X uses your public posts, and what you say to Grok, to train its AI.<br>*X says a thumbs up or down on an answer may still be used after you turn this off.* | **On**, says [TechCrunch, 2024](https://techcrunch.com/2024/07/26/heres-how-to-disable-x-twitter-from-using-your-data-to-train-its-grok-ai/) | [**Open it**](https://x.com/settings/grok_settings)<br>Settings > Privacy and safety > Data sharing and personalization > Grok & Third-party Collaborators<br>Switch: *Allow your public data as well as your interactions, inputs, and results with Grok and xAI to be used for training* | [X Help Center](https://help.x.com/en/using-x/about-grok) |
 
 ## No switch for these
 
+- **PlayStation and Sony's AI.** Sony's privacy policy says it may use personal information to develop and train AI. The privacy choices it lists don't cover that. You can still limit device data and personal ads in your account and console settings. ([Sony's privacy policy, UK](https://www.playstation.com/en-gb/legal/privacy-policy/), [PPC Land, Dec 2026](https://ppc.land/playstations-ai-clause-took-effect-in-september-the-email-came-at-christmas/))
 - **Meta AI training on public posts.** In the EU and the UK you can send Meta a form to object. In the US there is no switch. Fast Company suggests sharing with friends only, since public posts are what Meta uses. ([Engadget](https://www.engadget.com/2240136/how-to-limit-instragram-from-using-data-for-ai-ads/), [Tom's Guide, July 2026](https://www.tomsguide.com/ai/i-checked-the-privacy-settings-of-every-major-ai-chatbot-heres-how-they-actually-compare), [Fast Company, Dec 2026](https://www.fastcompany.com/91647258/turn-off-ai-training-google-microsoft-adobe-x-meta))
 - **Slack's shared AI models.** Slack uses workspace data to improve things like channel and emoji suggestions. Only a workspace owner can stop it, by email. Slack says it does not train generative AI on customer data unless the customer agrees. ([Slack privacy principles](https://slack.com/trust/data-management/privacy-principles))
 - **Atlassian metadata on Free, Standard and Premium.** Only Enterprise plans can turn this off. ([Atlassian FAQ](https://www.atlassian.com/trust/ai/data-contribution/faqs))

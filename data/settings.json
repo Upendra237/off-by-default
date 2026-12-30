@@ -85,7 +85,7 @@
               "url": "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training"
             }
           ],
-          "checked": "2026-12-26",
+          "checked": "2026-12-30",
           "seenInAccount": "2026-12-26"
         },
         {
@@ -413,7 +413,7 @@
               "url": "https://www.tomsguide.com/ai/claude/your-claude-chats-are-being-used-to-train-ai-heres-how-to-opt-out"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Tom's Guide, 2025",
             "url": "https://www.tomsguide.com/ai/claude/your-claude-chats-are-being-used-to-train-ai-heres-how-to-opt-out"
@@ -504,7 +504,7 @@
               "url": "https://www.tomsguide.com/ai/i-checked-the-privacy-settings-of-every-major-ai-chatbot-heres-how-they-actually-compare"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Tom's Guide, July 2026",
             "url": "https://www.tomsguide.com/ai/i-checked-the-privacy-settings-of-every-major-ai-chatbot-heres-how-they-actually-compare"
@@ -834,12 +834,13 @@
               "url": "https://techcrunch.com/2024/07/26/heres-how-to-disable-x-twitter-from-using-your-data-to-train-its-grok-ai/"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "TechCrunch, 2024",
             "url": "https://techcrunch.com/2024/07/26/heres-how-to-disable-x-twitter-from-using-your-data-to-train-its-grok-ai/"
           },
-          "startHere": true
+          "startHere": true,
+          "note": "X says a thumbs up or down on an answer may still be used after you turn this off."
         },
         {
           "id": "x-grok-personal",
@@ -857,7 +858,7 @@
               "url": "https://help.x.com/en/using-x/about-grok"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-30"
         },
         {
           "id": "x-ads",
@@ -879,7 +880,7 @@
               "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "UK competition authority study, 2020",
             "url": "https://assets.publishing.service.gov.uk/media/5fe49595d3bf7f089f9998ce/Appendix_K_-_consumer_controls_over_platforms__data_collection_WEB.pdf"
@@ -987,7 +988,7 @@
               "url": "https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Ring Support",
             "url": "https://ring.com/support/articles/nzhv0/Amazon-Sidewalk-for-Ring-devices"
@@ -1015,12 +1016,13 @@
               "url": "https://www.popsci.com/diy/how-to-turn-off-ring-search-party/"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Popular Science, Feb 2026",
             "url": "https://www.popsci.com/diy/how-to-turn-off-ring-search-party/"
           },
-          "byHand": "It is in a phone or desktop app."
+          "byHand": "It is in a phone or desktop app.",
+          "note": "It has two parts, lost pets and wildfires. Turn off each one you don't want."
         }
       ]
     },
@@ -1222,7 +1224,7 @@
               "url": "https://redact.dev/blog/pinterest-ai-opt-out-guide"
             }
           ],
-          "checked": "2026-12-26",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Redact, Sept 2026",
             "url": "https://redact.dev/blog/pinterest-ai-opt-out-guide"
@@ -1456,7 +1458,7 @@
               "url": "https://proton.me/blog/amazon-ai-training"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Malwarebytes, Aug 2026",
             "url": "https://www.malwarebytes.com/blog/ai/2026/08/twitch-wants-your-content-for-amazon-ai-training-heres-how-to-opt-out"
@@ -1510,7 +1512,7 @@
               "url": "https://help.netflix.com/en/node/100637"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-30"
         },
         {
           "id": "netflix-matched",
@@ -1529,7 +1531,7 @@
               "url": "https://help.netflix.com/en/node/100637"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-30"
         }
       ]
     },
@@ -1640,7 +1642,7 @@
               "url": "https://communityhub.strava.com/insider-journal-9/what-are-my-default-settings-when-i-create-a-strava-account-1517"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Strava Community Hub",
             "url": "https://communityhub.strava.com/insider-journal-9/what-are-my-default-settings-when-i-create-a-strava-account-1517"
@@ -1709,7 +1711,7 @@
           "what": "GitHub uses what you type into Copilot, and the code around it, to train AI.",
           "label": "Allow GitHub to use my data for AI model training",
           "starts": "on",
-          "note": "Since 24 April 2026. Business and Enterprise accounts are not included.",
+          "note": "Since 24 April 2026. Business and Enterprise accounts are not included, and neither are students and teachers who get Copilot Pro through GitHub Education.",
           "who": "Copilot Free, Pro, Pro+ and Max",
           "path": "Profile picture > Copilot settings > Disabled",
           "link": "https://github.com/settings/copilot",
@@ -1724,7 +1726,7 @@
               "url": "https://docs.github.com/copilot/how-tos/manage-your-account/managing-copilot-policies-as-an-individual-subscriber"
             }
           ],
-          "checked": "2026-12-26",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "GitHub blog, Mar 2026",
             "url": "https://blog.github.com/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/"
@@ -1799,7 +1801,7 @@
           "what": "Canva uses your designs to improve its AI features.",
           "label": "AI-powered features can learn and improve with your content",
           "starts": "unstated",
-          "note": "Business, Enterprise and Education accounts can't change it, and Canva says it does not use Business and Enterprise content.",
+          "note": "Business, Enterprise and Education accounts can't change it, and Canva says it does not use their content.",
           "path": "Settings > Privacy controls",
           "link": "https://www.canva.com/settings/privacy-preferences",
           "basis": "company",
@@ -1813,7 +1815,7 @@
               "url": "https://redact.dev/blog/canva-ai-training-opt-out"
             }
           ],
-          "checked": "2026-12-25"
+          "checked": "2026-12-30"
         }
       ]
     },
@@ -1840,7 +1842,7 @@
               "url": "https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Figma Help Center",
             "url": "https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization"
@@ -1872,7 +1874,7 @@
               "url": "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Grammarly Support",
             "url": "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control"
@@ -1907,7 +1909,7 @@
               "url": "https://www.atlassian.com/trust/ai/data-contribution/faqs"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Atlassian Support",
             "url": "https://support.atlassian.com/security-and-access-policies/docs/data-contribution-settings/"
@@ -1995,7 +1997,7 @@
               "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
             }
           ],
-          "checked": "2026-12-25",
+          "checked": "2026-12-30",
           "startsSource": {
             "name": "Mistral Help Center",
             "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training"
@@ -2079,6 +2081,20 @@
     }
   ],
   "noSwitch": [
+    {
+      "name": "PlayStation and Sony's AI",
+      "text": "Sony's privacy policy says it may use personal information to develop and train AI. The privacy choices it lists don't cover that. You can still limit device data and personal ads in your account and console settings.",
+      "sources": [
+        {
+          "name": "Sony's privacy policy, UK",
+          "url": "https://www.playstation.com/en-gb/legal/privacy-policy/"
+        },
+        {
+          "name": "PPC Land, Dec 2026",
+          "url": "https://ppc.land/playstations-ai-clause-took-effect-in-september-the-email-came-at-christmas/"
+        }
+      ]
+    },
     {
       "name": "Meta AI training on public posts",
       "text": "In the EU and the UK you can send Meta a form to object. In the US there is no switch. Fast Company suggests sharing with friends only, since public posts are what Meta uses.",

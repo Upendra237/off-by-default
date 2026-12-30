@@ -22,7 +22,7 @@ More for this app: [AI training](ai-training.md#amazon-alexa-and-ring) · [Ads](
 | What to turn off | How it starts | Where the switch is | Source |
 |---|---|---|---|
 | **Ring and Echo sharing your internet with neighbors**<br>Your device can carry a little internet traffic for other people's devices nearby. Amazon sets a monthly limit.<br>*For: Devices that support Sidewalk.* | **On** | Ring app > menu > Control Center > Amazon Sidewalk. On Echo: Alexa app > More > Settings > Account Settings > Amazon Sidewalk | [Ring Support](https://ring.com/support/articles/nzhv0/Amazon-Sidewalk-for-Ring-devices)<br>[Boston.com, 2022](https://boston.com/news/technology/2022/07/27/the-default-tech-settings-you-should-turn-off-right-away/) |
-| **Ring cameras joining neighborhood searches**<br>AI checks your outdoor camera's recordings for lost dogs, and for signs of wildfire. Ring asks you before it shares a video.<br>*For: US and UK, outdoor cameras.* | **On**, says [Popular Science, Feb 2026](https://www.popsci.com/diy/how-to-turn-off-ring-search-party/) | Ring app > menu > Control Center > Search Party | [Ring Support](https://ring.com/support/articles/pkhj7/search-party) |
+| **Ring cameras joining neighborhood searches**<br>AI checks your outdoor camera's recordings for lost dogs, and for signs of wildfire. Ring asks you before it shares a video.<br>*For: US and UK, outdoor cameras.*<br>*It has two parts, lost pets and wildfires. Turn off each one you don't want.* | **On**, says [Popular Science, Feb 2026](https://www.popsci.com/diy/how-to-turn-off-ring-search-party/) | Ring app > menu > Control Center > Search Party | [Ring Support](https://ring.com/support/articles/pkhj7/search-party) |
 
 ## Discord
 

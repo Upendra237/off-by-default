@@ -4,7 +4,8 @@
 
 - We read the company's own help page for each switch, and we link to it. That worked for {{COMPANY}} of the {{TOTAL}}. The other {{NEWS}} are marked †.
 - We only write that a switch starts on if a source says so. For {{UNSTATED}} of the {{TOTAL}}, the company does not say.
-- We last checked the whole list on {{UPDATED}}. For some pages we read a saved copy that was up to two months old.
+- We last checked the whole list on {{UPDATED}}. For some pages we read a saved copy that was up to three months old.
+- On 30 December 2026 we read the sources for {{AGAIN}} of them again. The switches had not moved.
 - For {{SEEN}} of the {{TOTAL}}, we opened the link in a real account on 26 December 2026 and saw the switch there. They are marked ✓. We have not seen the others in an account yet.
 
 Companies move their settings, and yours may look different.
